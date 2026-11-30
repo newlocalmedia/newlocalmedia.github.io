@@ -1,10 +1,334 @@
 {
-  "generated_at": "2026-11-30T08:30:16.102Z",
+  "generated_at": "2026-11-30T22:41:20.146Z",
   "accounts": [
     {
       "user": "newlocalmedia",
       "profile_url": "https://github.com/newlocalmedia",
       "repos": [
+        {
+          "id": 1413001152,
+          "name": "pullquote-demo",
+          "full_name": "newlocalmedia/pullquote-demo",
+          "html_url": "https://github.com/newlocalmedia/pullquote-demo",
+          "description": "An experimental WordPress Article Extract block, Gutenberg proposal, and self-contained Playground demo.",
+          "homepage": null,
+          "stargazers_count": 0,
+          "language": "JavaScript",
+          "updated_at": "2026-11-30T22:25:38Z",
+          "fork": false,
+          "archived": false,
+          "owner": {
+            "login": "newlocalmedia",
+            "avatar_url": "https://avatars.githubusercontent.com/u/63824114?v=4",
+            "html_url": "https://github.com/newlocalmedia"
+          }
+        },
+        {
+          "id": 1322329663,
+          "name": "wp-effect-authorization",
+          "full_name": "newlocalmedia/wp-effect-authorization",
+          "html_url": "https://github.com/newlocalmedia/wp-effect-authorization",
+          "description": "Research: why a WordPress plugin cannot gate consequential actions, and a Core-owned effect-authorization boundary that can. Two failed prototypes, one working demonstrator, and the finding that explains both.",
+          "homepage": null,
+          "stargazers_count": 0,
+          "language": "PHP",
+          "updated_at": "2026-11-30T22:17:57Z",
+          "fork": false,
+          "archived": false,
+          "owner": {
+            "login": "newlocalmedia",
+            "avatar_url": "https://avatars.githubusercontent.com/u/63824114?v=4",
+            "html_url": "https://github.com/newlocalmedia"
+          }
+        },
+        {
+          "id": 1303201605,
+          "name": "wp-plugin-evaluator",
+          "full_name": "newlocalmedia/wp-plugin-evaluator",
+          "html_url": "https://github.com/newlocalmedia/wp-plugin-evaluator",
+          "description": "Interactive WordPress plugin evaluation scorecard — weighted go/no-go scoring for picking or rejecting plugins.",
+          "homepage": "https://newlocalmedia.github.io/wp-plugin-evaluator/",
+          "stargazers_count": 0,
+          "language": "HTML",
+          "updated_at": "2026-11-30T22:25:32Z",
+          "fork": false,
+          "archived": false,
+          "owner": {
+            "login": "newlocalmedia",
+            "avatar_url": "https://avatars.githubusercontent.com/u/63824114?v=4",
+            "html_url": "https://github.com/newlocalmedia"
+          }
+        },
+        {
+          "id": 1221783215,
+          "name": "code-design-review-skills",
+          "full_name": "newlocalmedia/code-design-review-skills",
+          "html_url": "https://github.com/newlocalmedia/code-design-review-skills",
+          "description": "AI mentoring and philosophy review skills for simplicity-first software design.",
+          "homepage": "https://github.com/dknauss/code-design-review-skills",
+          "stargazers_count": 0,
+          "language": null,
+          "updated_at": "2026-11-30T22:17:55Z",
+          "fork": false,
+          "archived": false,
+          "owner": {
+            "login": "newlocalmedia",
+            "avatar_url": "https://avatars.githubusercontent.com/u/63824114?v=4",
+            "html_url": "https://github.com/newlocalmedia"
+          }
+        },
+        {
+          "id": 1275800644,
+          "name": "wp-texturize-inline-quote-fix",
+          "full_name": "newlocalmedia/wp-texturize-inline-quote-fix",
+          "html_url": "https://github.com/newlocalmedia/wp-texturize-inline-quote-fix",
+          "description": "Stopgap mu-plugin for WordPress core Trac #18549 — fixes quotes/apostrophes wptexturize() curls the wrong way after a closing inline tag. ",
+          "homepage": "",
+          "stargazers_count": 0,
+          "language": "PHP",
+          "updated_at": "2026-11-30T22:25:27Z",
+          "fork": false,
+          "archived": false,
+          "owner": {
+            "login": "newlocalmedia",
+            "avatar_url": "https://avatars.githubusercontent.com/u/63824114?v=4",
+            "html_url": "https://github.com/newlocalmedia"
+          }
+        },
+        {
+          "id": 1284532495,
+          "name": "Require-Email-2FA",
+          "full_name": "newlocalmedia/Require-Email-2FA",
+          "html_url": "https://github.com/newlocalmedia/Require-Email-2FA",
+          "description": "Make two-factor mandatory for all WordPress users (emailed-code floor, per-role exclusions) and lock the XML-RPC/REST API-login path to an allowlist. Optional must-use mode.",
+          "homepage": "https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/dknauss/Require-Email-2FA/main/playground/demo-blueprint.json",
+          "stargazers_count": 3,
+          "language": "PHP",
+          "updated_at": "2026-11-30T22:25:15Z",
+          "fork": false,
+          "archived": false,
+          "owner": {
+            "login": "newlocalmedia",
+            "avatar_url": "https://avatars.githubusercontent.com/u/63824114?v=4",
+            "html_url": "https://github.com/newlocalmedia"
+          }
+        },
+        {
+          "id": 1279310601,
+          "name": "wp-pullquote-aside",
+          "full_name": "newlocalmedia/wp-pullquote-aside",
+          "html_url": "https://github.com/newlocalmedia/wp-pullquote-aside",
+          "description": "Render the WordPress core Pullquote block as a semantically correct <aside> instead of a <blockquote>. A pull quote is paratextual, not a quotation. See Gutenberg #11610.",
+          "homepage": null,
+          "stargazers_count": 0,
+          "language": "PHP",
+          "updated_at": "2026-11-30T22:17:51Z",
+          "fork": false,
+          "archived": false,
+          "owner": {
+            "login": "newlocalmedia",
+            "avatar_url": "https://avatars.githubusercontent.com/u/63824114?v=4",
+            "html_url": "https://github.com/newlocalmedia"
+          }
+        },
+        {
+          "id": 1329411208,
+          "name": "two-factor-enrollment",
+          "full_name": "newlocalmedia/two-factor-enrollment",
+          "html_url": "https://github.com/newlocalmedia/two-factor-enrollment",
+          "description": "Two-factor enrollment onboarding for the WordPress Two Factor plugin. Enrolls covered users during login, before an auth cookie exists. Owns no policy.",
+          "homepage": null,
+          "stargazers_count": 1,
+          "language": "PHP",
+          "updated_at": "2026-11-30T22:25:21Z",
+          "fork": false,
+          "archived": false,
+          "owner": {
+            "login": "newlocalmedia",
+            "avatar_url": "https://avatars.githubusercontent.com/u/63824114?v=4",
+            "html_url": "https://github.com/newlocalmedia"
+          }
+        },
+        {
+          "id": 1159501867,
+          "name": "wordpress-2fa-ecosystem",
+          "full_name": "newlocalmedia/wordpress-2fa-ecosystem",
+          "html_url": "https://github.com/newlocalmedia/wordpress-2fa-ecosystem",
+          "description": "Developer reference: how major WordPress 2FA plugins store secrets, detect users, and validate codes. Includes Sudo bridge examples for WP 2FA, Wordfence, and AIOS.",
+          "homepage": "https://github.com/dknauss/wordpress-2fa-ecosystem",
+          "stargazers_count": 1,
+          "language": "PHP",
+          "updated_at": "2026-11-30T22:14:19Z",
+          "fork": false,
+          "archived": false,
+          "owner": {
+            "login": "newlocalmedia",
+            "avatar_url": "https://avatars.githubusercontent.com/u/63824114?v=4",
+            "html_url": "https://github.com/newlocalmedia"
+          }
+        },
+        {
+          "id": 1170971819,
+          "name": "ai-assisted-docs",
+          "full_name": "newlocalmedia/ai-assisted-docs",
+          "html_url": "https://github.com/newlocalmedia/ai-assisted-docs",
+          "description": "Methodology and process documentation for AI-assisted technical writing and review — a practical exploration.",
+          "homepage": "https://github.com/dknauss/ai-assisted-docs",
+          "stargazers_count": 3,
+          "language": "Shell",
+          "updated_at": "2026-11-30T22:14:16Z",
+          "fork": false,
+          "archived": false,
+          "owner": {
+            "login": "newlocalmedia",
+            "avatar_url": "https://avatars.githubusercontent.com/u/63824114?v=4",
+            "html_url": "https://github.com/newlocalmedia"
+          }
+        },
+        {
+          "id": 1269513041,
+          "name": "wp-perfopt-guide",
+          "full_name": "newlocalmedia/wp-perfopt-guide",
+          "html_url": "https://github.com/newlocalmedia/wp-perfopt-guide",
+          "description": "WordPress performance optimization guidance for developers, technical leads, SREs, and enterprise operators.",
+          "homepage": null,
+          "stargazers_count": 0,
+          "language": null,
+          "updated_at": "2026-11-30T22:14:14Z",
+          "fork": false,
+          "archived": false,
+          "owner": {
+            "login": "newlocalmedia",
+            "avatar_url": "https://avatars.githubusercontent.com/u/63824114?v=4",
+            "html_url": "https://github.com/newlocalmedia"
+          }
+        },
+        {
+          "id": 1160457512,
+          "name": "wordpress-runbook-template",
+          "full_name": "newlocalmedia/wordpress-runbook-template",
+          "html_url": "https://github.com/newlocalmedia/wordpress-runbook-template",
+          "description": "WordPress operations runbook template: production procedures for deployment, maintenance, backup, incident response, and recovery.",
+          "homepage": "https://github.com/dknauss/wordpress-runbook-template",
+          "stargazers_count": 4,
+          "language": null,
+          "updated_at": "2026-11-30T22:14:12Z",
+          "fork": false,
+          "archived": false,
+          "owner": {
+            "login": "newlocalmedia",
+            "avatar_url": "https://avatars.githubusercontent.com/u/63824114?v=4",
+            "html_url": "https://github.com/newlocalmedia"
+          }
+        },
+        {
+          "id": 1159560835,
+          "name": "wp-security-style-guide",
+          "full_name": "newlocalmedia/wp-security-style-guide",
+          "html_url": "https://github.com/newlocalmedia/wp-security-style-guide",
+          "description": "WordPress security style guide: terminology, voice, and editorial standards for accurate security communication.",
+          "homepage": "https://github.com/dknauss/wp-security-style-guide",
+          "stargazers_count": 1,
+          "language": null,
+          "updated_at": "2026-11-30T22:14:10Z",
+          "fork": false,
+          "archived": false,
+          "owner": {
+            "login": "newlocalmedia",
+            "avatar_url": "https://avatars.githubusercontent.com/u/63824114?v=4",
+            "html_url": "https://github.com/newlocalmedia"
+          }
+        },
+        {
+          "id": 1159560867,
+          "name": "wp-security-benchmark",
+          "full_name": "newlocalmedia/wp-security-benchmark",
+          "html_url": "https://github.com/newlocalmedia/wp-security-benchmark",
+          "description": "WordPress security benchmark: prescriptive full-stack hardening controls for current supported WordPress releases on Linux.",
+          "homepage": "https://github.com/dknauss/wp-security-benchmark",
+          "stargazers_count": 3,
+          "language": null,
+          "updated_at": "2026-11-30T22:14:08Z",
+          "fork": false,
+          "archived": false,
+          "owner": {
+            "login": "newlocalmedia",
+            "avatar_url": "https://avatars.githubusercontent.com/u/63824114?v=4",
+            "html_url": "https://github.com/newlocalmedia"
+          }
+        },
+        {
+          "id": 1159682753,
+          "name": "wp-security-hardening-guide",
+          "full_name": "newlocalmedia/wp-security-hardening-guide",
+          "html_url": "https://github.com/newlocalmedia/wp-security-hardening-guide",
+          "description": "WordPress security architecture and hardening guide: enterprise practices for threat mitigation, authentication, and supply chain defense.",
+          "homepage": "https://github.com/dknauss/wp-security-hardening-guide",
+          "stargazers_count": 3,
+          "language": null,
+          "updated_at": "2026-11-30T22:14:06Z",
+          "fork": false,
+          "archived": false,
+          "owner": {
+            "login": "newlocalmedia",
+            "avatar_url": "https://avatars.githubusercontent.com/u/63824114?v=4",
+            "html_url": "https://github.com/newlocalmedia"
+          }
+        },
+        {
+          "id": 1264131469,
+          "name": "Maestro",
+          "full_name": "newlocalmedia/Maestro",
+          "html_url": "https://github.com/newlocalmedia/Maestro",
+          "description": "Orchestrate your WordPress admin menus by editing them in place. Rename, reorder, swap icons, and hide items per role, right on the menu.",
+          "homepage": "https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/newlocalmedia/Maestro/main/playground/blueprint-stable.json",
+          "stargazers_count": 3,
+          "language": "PHP",
+          "updated_at": "2026-11-30T22:03:45Z",
+          "fork": false,
+          "archived": false,
+          "owner": {
+            "login": "newlocalmedia",
+            "avatar_url": "https://avatars.githubusercontent.com/u/63824114?v=4",
+            "html_url": "https://github.com/newlocalmedia"
+          }
+        },
+        {
+          "id": 1203393463,
+          "name": "Borges",
+          "full_name": "newlocalmedia/Borges",
+          "html_url": "https://github.com/newlocalmedia/Borges",
+          "description": "WordPress bibliography block: DOI/BibTeX to static, reference-manager friendly bibliographies.",
+          "homepage": "https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/newlocalmedia/Borges/main/playground/blueprint.json",
+          "stargazers_count": 3,
+          "language": "JavaScript",
+          "updated_at": "2026-11-30T22:24:39Z",
+          "fork": false,
+          "archived": false,
+          "owner": {
+            "login": "newlocalmedia",
+            "avatar_url": "https://avatars.githubusercontent.com/u/63824114?v=4",
+            "html_url": "https://github.com/newlocalmedia"
+          }
+        },
+        {
+          "id": 1319788156,
+          "name": "Keel",
+          "full_name": "newlocalmedia/Keel",
+          "html_url": "https://github.com/newlocalmedia/Keel",
+          "description": "Surface and set smart WordPress defaults with actionable Site Health reporting for security, privacy, performance, and core updates — including the same-line security patches your Updates screen may not show.",
+          "homepage": "https://newlocalmedia.github.io/projects/dknauss/Keel/",
+          "stargazers_count": 3,
+          "language": "PHP",
+          "updated_at": "2026-11-30T22:25:54Z",
+          "fork": false,
+          "archived": false,
+          "owner": {
+            "login": "newlocalmedia",
+            "avatar_url": "https://avatars.githubusercontent.com/u/63824114?v=4",
+            "html_url": "https://github.com/newlocalmedia"
+          }
+        },
         {
           "id": 1189856768,
           "name": "capm-for-agencies",
@@ -24,18 +348,18 @@
           }
         }
       ],
-      "total_repos": 1,
-      "total_stars": 1,
+      "total_repos": 19,
+      "total_stars": 29,
       "latest_repo": {
-        "id": 1189856768,
-        "name": "capm-for-agencies",
-        "full_name": "newlocalmedia/capm-for-agencies",
-        "html_url": "https://github.com/newlocalmedia/capm-for-agencies",
-        "description": "A risk-based pricing model for agencies",
-        "homepage": null,
-        "stargazers_count": 1,
-        "language": "HTML",
-        "updated_at": "2026-06-14T16:27:52Z",
+        "id": 1319788156,
+        "name": "Keel",
+        "full_name": "newlocalmedia/Keel",
+        "html_url": "https://github.com/newlocalmedia/Keel",
+        "description": "Surface and set smart WordPress defaults with actionable Site Health reporting for security, privacy, performance, and core updates — including the same-line security patches your Updates screen may not show.",
+        "homepage": "https://newlocalmedia.github.io/projects/dknauss/Keel/",
+        "stargazers_count": 3,
+        "language": "PHP",
+        "updated_at": "2026-11-30T22:25:54Z",
         "fork": false,
         "archived": false,
         "owner": {
@@ -50,51 +374,15 @@
       "profile_url": "https://github.com/dknauss",
       "repos": [
         {
-          "id": 1319788156,
-          "name": "Keel",
-          "full_name": "dknauss/Keel",
-          "html_url": "https://github.com/dknauss/Keel",
-          "description": "Surface and set smart WordPress defaults with actionable Site Health reporting for security, privacy, performance, and core updates — including the same-line security patches your Updates screen may not show.",
-          "homepage": "https://newlocalmedia.github.io/projects/dknauss/Keel/",
-          "stargazers_count": 3,
-          "language": "PHP",
-          "updated_at": "2026-11-30T05:40:44Z",
-          "fork": false,
-          "archived": false,
-          "owner": {
-            "login": "dknauss",
-            "avatar_url": "https://avatars.githubusercontent.com/u/273554?v=4",
-            "html_url": "https://github.com/dknauss"
-          }
-        },
-        {
-          "id": 1203393463,
-          "name": "Borges",
-          "full_name": "dknauss/Borges",
-          "html_url": "https://github.com/dknauss/Borges",
-          "description": "WordPress bibliography block: DOI/BibTeX to static, reference-manager friendly bibliographies.",
-          "homepage": "https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/dknauss/borges-bibliography-builder/main/playground/blueprint.json",
-          "stargazers_count": 3,
-          "language": "JavaScript",
-          "updated_at": "2026-11-30T06:54:30Z",
-          "fork": false,
-          "archived": false,
-          "owner": {
-            "login": "dknauss",
-            "avatar_url": "https://avatars.githubusercontent.com/u/273554?v=4",
-            "html_url": "https://github.com/dknauss"
-          }
-        },
-        {
-          "id": 1159560867,
-          "name": "wp-security-benchmark",
-          "full_name": "dknauss/wp-security-benchmark",
-          "html_url": "https://github.com/dknauss/wp-security-benchmark",
-          "description": "WordPress security benchmark: prescriptive full-stack hardening controls for current supported WordPress releases on Linux.",
-          "homepage": "https://github.com/dknauss/wp-security-benchmark",
-          "stargazers_count": 3,
+          "id": 1478477962,
+          "name": "dknauss",
+          "full_name": "dknauss/dknauss",
+          "html_url": "https://github.com/dknauss/dknauss",
+          "description": "Profile README",
+          "homepage": null,
+          "stargazers_count": 0,
           "language": null,
-          "updated_at": "2026-11-25T09:28:43Z",
+          "updated_at": "2026-11-30T22:28:54Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -122,42 +410,6 @@
           }
         },
         {
-          "id": 1264131469,
-          "name": "Maestro",
-          "full_name": "dknauss/Maestro",
-          "html_url": "https://github.com/dknauss/Maestro",
-          "description": "Orchestrate your WordPress admin menus by editing them in place. Rename, reorder, swap icons, and hide items per role, right on the menu.",
-          "homepage": "https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/dknauss/Maestro/main/playground/blueprint-stable.json",
-          "stargazers_count": 3,
-          "language": "PHP",
-          "updated_at": "2026-11-30T05:40:38Z",
-          "fork": false,
-          "archived": false,
-          "owner": {
-            "login": "dknauss",
-            "avatar_url": "https://avatars.githubusercontent.com/u/273554?v=4",
-            "html_url": "https://github.com/dknauss"
-          }
-        },
-        {
-          "id": 1284532495,
-          "name": "Require-Email-2FA",
-          "full_name": "dknauss/Require-Email-2FA",
-          "html_url": "https://github.com/dknauss/Require-Email-2FA",
-          "description": "Make two-factor mandatory for all WordPress users (emailed-code floor, per-role exclusions) and lock the XML-RPC/REST API-login path to an allowlist. Optional must-use mode.",
-          "homepage": "https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/dknauss/Require-Email-2FA/main/playground/demo-blueprint.json",
-          "stargazers_count": 3,
-          "language": "PHP",
-          "updated_at": "2026-11-24T12:24:23Z",
-          "fork": false,
-          "archived": false,
-          "owner": {
-            "login": "dknauss",
-            "avatar_url": "https://avatars.githubusercontent.com/u/273554?v=4",
-            "html_url": "https://github.com/dknauss"
-          }
-        },
-        {
           "id": 1182666119,
           "name": "fedibots",
           "full_name": "dknauss/fedibots",
@@ -167,24 +419,6 @@
           "stargazers_count": 0,
           "language": "PHP",
           "updated_at": "2026-11-22T17:52:21Z",
-          "fork": false,
-          "archived": false,
-          "owner": {
-            "login": "dknauss",
-            "avatar_url": "https://avatars.githubusercontent.com/u/273554?v=4",
-            "html_url": "https://github.com/dknauss"
-          }
-        },
-        {
-          "id": 1413001152,
-          "name": "pullquote-demo",
-          "full_name": "dknauss/pullquote-demo",
-          "html_url": "https://github.com/dknauss/pullquote-demo",
-          "description": "An experimental WordPress Article Extract block, Gutenberg proposal, and self-contained Playground demo.",
-          "homepage": null,
-          "stargazers_count": 0,
-          "language": "JavaScript",
-          "updated_at": "2026-11-12T20:06:07Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -212,24 +446,6 @@
           }
         },
         {
-          "id": 1329411208,
-          "name": "two-factor-enrollment",
-          "full_name": "dknauss/two-factor-enrollment",
-          "html_url": "https://github.com/dknauss/two-factor-enrollment",
-          "description": "Two-factor enrollment onboarding for the WordPress Two Factor plugin. Enrolls covered users during login, before an auth cookie exists. Owns no policy.",
-          "homepage": null,
-          "stargazers_count": 1,
-          "language": "PHP",
-          "updated_at": "2026-11-12T20:07:10Z",
-          "fork": false,
-          "archived": false,
-          "owner": {
-            "login": "dknauss",
-            "avatar_url": "https://avatars.githubusercontent.com/u/273554?v=4",
-            "html_url": "https://github.com/dknauss"
-          }
-        },
-        {
           "id": 1175597908,
           "name": "author-identity",
           "full_name": "dknauss/author-identity",
@@ -239,42 +455,6 @@
           "stargazers_count": 0,
           "language": "PHP",
           "updated_at": "2026-11-17T20:10:28Z",
-          "fork": false,
-          "archived": false,
-          "owner": {
-            "login": "dknauss",
-            "avatar_url": "https://avatars.githubusercontent.com/u/273554?v=4",
-            "html_url": "https://github.com/dknauss"
-          }
-        },
-        {
-          "id": 1159682753,
-          "name": "wp-security-hardening-guide",
-          "full_name": "dknauss/wp-security-hardening-guide",
-          "html_url": "https://github.com/dknauss/wp-security-hardening-guide",
-          "description": "WordPress security architecture and hardening guide: enterprise practices for threat mitigation, authentication, and supply chain defense.",
-          "homepage": "https://github.com/dknauss/wp-security-hardening-guide",
-          "stargazers_count": 3,
-          "language": null,
-          "updated_at": "2026-11-02T20:37:44Z",
-          "fork": false,
-          "archived": false,
-          "owner": {
-            "login": "dknauss",
-            "avatar_url": "https://avatars.githubusercontent.com/u/273554?v=4",
-            "html_url": "https://github.com/dknauss"
-          }
-        },
-        {
-          "id": 1159501867,
-          "name": "wordpress-2fa-ecosystem",
-          "full_name": "dknauss/wordpress-2fa-ecosystem",
-          "html_url": "https://github.com/dknauss/wordpress-2fa-ecosystem",
-          "description": "Developer reference: how major WordPress 2FA plugins store secrets, detect users, and validate codes. Includes Sudo bridge examples for WP 2FA, Wordfence, and AIOS.",
-          "homepage": "https://github.com/dknauss/wordpress-2fa-ecosystem",
-          "stargazers_count": 1,
-          "language": "PHP",
-          "updated_at": "2026-11-02T18:54:35Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -302,24 +482,6 @@
           }
         },
         {
-          "id": 1275800644,
-          "name": "wp-texturize-inline-quote-fix",
-          "full_name": "dknauss/wp-texturize-inline-quote-fix",
-          "html_url": "https://github.com/dknauss/wp-texturize-inline-quote-fix",
-          "description": "Stopgap mu-plugin for WordPress core Trac #18549 — fixes quotes/apostrophes wptexturize() curls the wrong way after a closing inline tag. ",
-          "homepage": "",
-          "stargazers_count": 0,
-          "language": "PHP",
-          "updated_at": "2026-11-14T02:29:26Z",
-          "fork": false,
-          "archived": false,
-          "owner": {
-            "login": "dknauss",
-            "avatar_url": "https://avatars.githubusercontent.com/u/273554?v=4",
-            "html_url": "https://github.com/dknauss"
-          }
-        },
-        {
           "id": 1154983208,
           "name": "Sudo",
           "full_name": "dknauss/Sudo",
@@ -331,150 +493,6 @@
           "updated_at": "2026-10-19T20:57:59Z",
           "fork": false,
           "archived": true,
-          "owner": {
-            "login": "dknauss",
-            "avatar_url": "https://avatars.githubusercontent.com/u/273554?v=4",
-            "html_url": "https://github.com/dknauss"
-          }
-        },
-        {
-          "id": 1170971819,
-          "name": "ai-assisted-docs",
-          "full_name": "dknauss/ai-assisted-docs",
-          "html_url": "https://github.com/dknauss/ai-assisted-docs",
-          "description": "Methodology and process documentation for AI-assisted technical writing and review — a practical exploration.",
-          "homepage": "https://github.com/dknauss/ai-assisted-docs",
-          "stargazers_count": 3,
-          "language": "Shell",
-          "updated_at": "2026-10-08T04:10:01Z",
-          "fork": false,
-          "archived": false,
-          "owner": {
-            "login": "dknauss",
-            "avatar_url": "https://avatars.githubusercontent.com/u/273554?v=4",
-            "html_url": "https://github.com/dknauss"
-          }
-        },
-        {
-          "id": 1159560835,
-          "name": "wp-security-style-guide",
-          "full_name": "dknauss/wp-security-style-guide",
-          "html_url": "https://github.com/dknauss/wp-security-style-guide",
-          "description": "WordPress security style guide: terminology, voice, and editorial standards for accurate security communication.",
-          "homepage": "https://github.com/dknauss/wp-security-style-guide",
-          "stargazers_count": 1,
-          "language": null,
-          "updated_at": "2026-11-17T20:10:54Z",
-          "fork": false,
-          "archived": false,
-          "owner": {
-            "login": "dknauss",
-            "avatar_url": "https://avatars.githubusercontent.com/u/273554?v=4",
-            "html_url": "https://github.com/dknauss"
-          }
-        },
-        {
-          "id": 1160457512,
-          "name": "wordpress-runbook-template",
-          "full_name": "dknauss/wordpress-runbook-template",
-          "html_url": "https://github.com/dknauss/wordpress-runbook-template",
-          "description": "WordPress operations runbook template: production procedures for deployment, maintenance, backup, incident response, and recovery.",
-          "homepage": "https://github.com/dknauss/wordpress-runbook-template",
-          "stargazers_count": 4,
-          "language": null,
-          "updated_at": "2026-10-08T03:51:29Z",
-          "fork": false,
-          "archived": false,
-          "owner": {
-            "login": "dknauss",
-            "avatar_url": "https://avatars.githubusercontent.com/u/273554?v=4",
-            "html_url": "https://github.com/dknauss"
-          }
-        },
-        {
-          "id": 1322329663,
-          "name": "wp-effect-authorization",
-          "full_name": "dknauss/wp-effect-authorization",
-          "html_url": "https://github.com/dknauss/wp-effect-authorization",
-          "description": "Research: why a WordPress plugin cannot gate consequential actions, and a Core-owned effect-authorization boundary that can. Two failed prototypes, one working demonstrator, and the finding that explains both.",
-          "homepage": null,
-          "stargazers_count": 0,
-          "language": "PHP",
-          "updated_at": "2026-08-08T13:29:00Z",
-          "fork": false,
-          "archived": false,
-          "owner": {
-            "login": "dknauss",
-            "avatar_url": "https://avatars.githubusercontent.com/u/273554?v=4",
-            "html_url": "https://github.com/dknauss"
-          }
-        },
-        {
-          "id": 1303201605,
-          "name": "wp-plugin-evaluator",
-          "full_name": "dknauss/wp-plugin-evaluator",
-          "html_url": "https://github.com/dknauss/wp-plugin-evaluator",
-          "description": "Interactive WordPress plugin evaluation scorecard — weighted go/no-go scoring for picking or rejecting plugins.",
-          "homepage": null,
-          "stargazers_count": 0,
-          "language": "HTML",
-          "updated_at": "2026-07-17T19:43:42Z",
-          "fork": false,
-          "archived": false,
-          "owner": {
-            "login": "dknauss",
-            "avatar_url": "https://avatars.githubusercontent.com/u/273554?v=4",
-            "html_url": "https://github.com/dknauss"
-          }
-        },
-        {
-          "id": 1221783215,
-          "name": "code-design-review-skills",
-          "full_name": "dknauss/code-design-review-skills",
-          "html_url": "https://github.com/dknauss/code-design-review-skills",
-          "description": "AI mentoring and philosophy review skills for simplicity-first software design.",
-          "homepage": "https://github.com/dknauss/code-design-review-skills",
-          "stargazers_count": 0,
-          "language": null,
-          "updated_at": "2026-07-03T06:46:13Z",
-          "fork": false,
-          "archived": false,
-          "owner": {
-            "login": "dknauss",
-            "avatar_url": "https://avatars.githubusercontent.com/u/273554?v=4",
-            "html_url": "https://github.com/dknauss"
-          }
-        },
-        {
-          "id": 1279310601,
-          "name": "wp-pullquote-aside",
-          "full_name": "dknauss/wp-pullquote-aside",
-          "html_url": "https://github.com/dknauss/wp-pullquote-aside",
-          "description": "Render the WordPress core Pullquote block as a semantically correct <aside> instead of a <blockquote>. A pull quote is paratextual, not a quotation. See Gutenberg #11610.",
-          "homepage": null,
-          "stargazers_count": 0,
-          "language": "PHP",
-          "updated_at": "2026-06-24T15:09:53Z",
-          "fork": false,
-          "archived": false,
-          "owner": {
-            "login": "dknauss",
-            "avatar_url": "https://avatars.githubusercontent.com/u/273554?v=4",
-            "html_url": "https://github.com/dknauss"
-          }
-        },
-        {
-          "id": 1269513041,
-          "name": "wp-perfopt-guide",
-          "full_name": "dknauss/wp-perfopt-guide",
-          "html_url": "https://github.com/dknauss/wp-perfopt-guide",
-          "description": "WordPress performance optimization guidance for developers, technical leads, SREs, and enterprise operators.",
-          "homepage": null,
-          "stargazers_count": 0,
-          "language": null,
-          "updated_at": "2026-08-30T23:53:09Z",
-          "fork": false,
-          "archived": false,
           "owner": {
             "login": "dknauss",
             "avatar_url": "https://avatars.githubusercontent.com/u/273554?v=4",
@@ -500,18 +518,18 @@
           }
         }
       ],
-      "total_repos": 25,
-      "total_stars": 76,
+      "total_repos": 8,
+      "total_stars": 48,
       "latest_repo": {
-        "id": 1203393463,
-        "name": "Borges",
-        "full_name": "dknauss/Borges",
-        "html_url": "https://github.com/dknauss/Borges",
-        "description": "WordPress bibliography block: DOI/BibTeX to static, reference-manager friendly bibliographies.",
-        "homepage": "https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/dknauss/borges-bibliography-builder/main/playground/blueprint.json",
-        "stargazers_count": 3,
-        "language": "JavaScript",
-        "updated_at": "2026-11-30T06:54:30Z",
+        "id": 1478477962,
+        "name": "dknauss",
+        "full_name": "dknauss/dknauss",
+        "html_url": "https://github.com/dknauss/dknauss",
+        "description": "Profile README",
+        "homepage": null,
+        "stargazers_count": 0,
+        "language": null,
+        "updated_at": "2026-11-30T22:28:54Z",
         "fork": false,
         "archived": false,
         "owner": {
