@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T01:13:09.649Z",
+  "generated_at": "2026-12-07T08:20:54.015Z",
   "accounts": [
     {
       "user": "newlocalmedia",
@@ -68,7 +68,7 @@
           "homepage": "",
           "stargazers_count": 0,
           "language": "PHP",
-          "updated_at": "2026-11-30T22:25:27Z",
+          "updated_at": "2026-12-07T01:41:58Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -86,7 +86,7 @@
           "homepage": "https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/dknauss/Require-Email-2FA/main/playground/demo-blueprint.json",
           "stargazers_count": 3,
           "language": "PHP",
-          "updated_at": "2026-11-30T22:25:15Z",
+          "updated_at": "2026-12-07T01:42:04Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -122,7 +122,7 @@
           "homepage": null,
           "stargazers_count": 1,
           "language": "PHP",
-          "updated_at": "2026-11-30T22:25:21Z",
+          "updated_at": "2026-12-07T01:15:01Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -140,7 +140,7 @@
           "homepage": "https://github.com/dknauss/wordpress-2fa-ecosystem",
           "stargazers_count": 1,
           "language": "PHP",
-          "updated_at": "2026-11-30T22:14:19Z",
+          "updated_at": "2026-12-07T01:13:18Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -158,7 +158,7 @@
           "homepage": "https://github.com/dknauss/ai-assisted-docs",
           "stargazers_count": 3,
           "language": "Shell",
-          "updated_at": "2026-11-30T22:14:16Z",
+          "updated_at": "2026-12-07T01:42:09Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -176,7 +176,7 @@
           "homepage": null,
           "stargazers_count": 0,
           "language": null,
-          "updated_at": "2026-11-30T22:14:14Z",
+          "updated_at": "2026-12-07T01:13:23Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -194,7 +194,7 @@
           "homepage": "https://github.com/dknauss/wordpress-runbook-template",
           "stargazers_count": 4,
           "language": null,
-          "updated_at": "2026-11-30T22:14:12Z",
+          "updated_at": "2026-12-07T01:13:28Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -212,7 +212,7 @@
           "homepage": "https://github.com/dknauss/wp-security-style-guide",
           "stargazers_count": 1,
           "language": null,
-          "updated_at": "2026-11-30T22:14:10Z",
+          "updated_at": "2026-12-07T01:13:35Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -230,7 +230,7 @@
           "homepage": "https://github.com/dknauss/wp-security-benchmark",
           "stargazers_count": 3,
           "language": null,
-          "updated_at": "2026-11-30T22:14:08Z",
+          "updated_at": "2026-12-07T01:13:40Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -248,7 +248,7 @@
           "homepage": "https://github.com/dknauss/wp-security-hardening-guide",
           "stargazers_count": 3,
           "language": null,
-          "updated_at": "2026-11-30T22:14:06Z",
+          "updated_at": "2026-12-07T01:13:45Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -333,15 +333,15 @@
       "total_repos": 18,
       "total_stars": 29,
       "latest_repo": {
-        "id": 1303201605,
-        "name": "wp-plugin-evaluator",
-        "full_name": "newlocalmedia/wp-plugin-evaluator",
-        "html_url": "https://github.com/newlocalmedia/wp-plugin-evaluator",
-        "description": "Interactive WordPress plugin evaluation scorecard — weighted go/no-go scoring for picking or rejecting plugins.",
-        "homepage": "https://newlocalmedia.github.io/wp-plugin-evaluator/",
-        "stargazers_count": 0,
-        "language": "HTML",
-        "updated_at": "2026-12-07T01:13:07Z",
+        "id": 1170971819,
+        "name": "ai-assisted-docs",
+        "full_name": "newlocalmedia/ai-assisted-docs",
+        "html_url": "https://github.com/newlocalmedia/ai-assisted-docs",
+        "description": "Methodology and process documentation for AI-assisted technical writing and review — a practical exploration.",
+        "homepage": "https://github.com/dknauss/ai-assisted-docs",
+        "stargazers_count": 3,
+        "language": "Shell",
+        "updated_at": "2026-12-07T01:42:09Z",
         "fork": false,
         "archived": false,
         "owner": {
@@ -400,7 +400,7 @@
           "homepage": "https://dknauss.github.io/cmt-gene-table/",
           "stargazers_count": 0,
           "language": "HTML",
-          "updated_at": "2026-12-04T19:03:43Z",
+          "updated_at": "2026-12-07T04:00:24Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -418,7 +418,7 @@
           "homepage": "https://github.com/dknauss/fedibots",
           "stargazers_count": 0,
           "language": "PHP",
-          "updated_at": "2026-11-22T17:52:21Z",
+          "updated_at": "2026-12-07T04:00:00Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -454,7 +454,7 @@
           "homepage": "https://dan.knauss.ca",
           "stargazers_count": 0,
           "language": "PHP",
-          "updated_at": "2026-12-01T04:41:36Z",
+          "updated_at": "2026-12-07T04:07:28Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -503,15 +503,15 @@
       "total_repos": 8,
       "total_stars": 47,
       "latest_repo": {
-        "id": 1417756787,
-        "name": "cmt-gene-table",
-        "full_name": "dknauss/cmt-gene-table",
-        "html_url": "https://github.com/dknauss/cmt-gene-table",
-        "description": "Open table of genes linked to Charcot-Marie-Tooth disease and related inherited neuropathies, built from ClinGen and Mondo. Download as Excel, CSV or JSON; cite by DOI.",
-        "homepage": "https://dknauss.github.io/cmt-gene-table/",
+        "id": 1175597908,
+        "name": "author-identity",
+        "full_name": "dknauss/author-identity",
+        "html_url": "https://github.com/dknauss/author-identity",
+        "description": "Structured author identity that travels with the work — across feeds, search, the fediverse, and AI — from one source of truth in WordPress.",
+        "homepage": "https://dan.knauss.ca",
         "stargazers_count": 0,
-        "language": "HTML",
-        "updated_at": "2026-12-04T19:03:43Z",
+        "language": "PHP",
+        "updated_at": "2026-12-07T04:07:28Z",
         "fork": false,
         "archived": false,
         "owner": {
