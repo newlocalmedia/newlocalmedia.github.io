@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T22:41:20.146Z",
+  "generated_at": "2026-12-07T01:13:09.649Z",
   "accounts": [
     {
       "user": "newlocalmedia",
@@ -14,25 +14,7 @@
           "homepage": null,
           "stargazers_count": 0,
           "language": "JavaScript",
-          "updated_at": "2026-11-30T22:25:38Z",
-          "fork": false,
-          "archived": false,
-          "owner": {
-            "login": "newlocalmedia",
-            "avatar_url": "https://avatars.githubusercontent.com/u/63824114?v=4",
-            "html_url": "https://github.com/newlocalmedia"
-          }
-        },
-        {
-          "id": 1322329663,
-          "name": "wp-effect-authorization",
-          "full_name": "newlocalmedia/wp-effect-authorization",
-          "html_url": "https://github.com/newlocalmedia/wp-effect-authorization",
-          "description": "Research: why a WordPress plugin cannot gate consequential actions, and a Core-owned effect-authorization boundary that can. Two failed prototypes, one working demonstrator, and the finding that explains both.",
-          "homepage": null,
-          "stargazers_count": 0,
-          "language": "PHP",
-          "updated_at": "2026-11-30T22:17:57Z",
+          "updated_at": "2026-12-07T01:13:02Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -50,7 +32,7 @@
           "homepage": "https://newlocalmedia.github.io/wp-plugin-evaluator/",
           "stargazers_count": 0,
           "language": "HTML",
-          "updated_at": "2026-11-30T22:25:32Z",
+          "updated_at": "2026-12-07T01:13:07Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -284,7 +266,7 @@
           "homepage": "https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/newlocalmedia/Maestro/main/playground/blueprint-stable.json",
           "stargazers_count": 3,
           "language": "PHP",
-          "updated_at": "2026-11-30T22:03:45Z",
+          "updated_at": "2026-12-02T21:57:01Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -302,7 +284,7 @@
           "homepage": "https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/newlocalmedia/Borges/main/playground/blueprint.json",
           "stargazers_count": 3,
           "language": "JavaScript",
-          "updated_at": "2026-11-30T22:24:39Z",
+          "updated_at": "2026-12-02T06:33:34Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -320,7 +302,7 @@
           "homepage": "https://newlocalmedia.github.io/projects/dknauss/Keel/",
           "stargazers_count": 3,
           "language": "PHP",
-          "updated_at": "2026-11-30T22:25:54Z",
+          "updated_at": "2026-12-03T07:03:30Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -348,18 +330,18 @@
           }
         }
       ],
-      "total_repos": 19,
+      "total_repos": 18,
       "total_stars": 29,
       "latest_repo": {
-        "id": 1319788156,
-        "name": "Keel",
-        "full_name": "newlocalmedia/Keel",
-        "html_url": "https://github.com/newlocalmedia/Keel",
-        "description": "Surface and set smart WordPress defaults with actionable Site Health reporting for security, privacy, performance, and core updates — including the same-line security patches your Updates screen may not show.",
-        "homepage": "https://newlocalmedia.github.io/projects/dknauss/Keel/",
-        "stargazers_count": 3,
-        "language": "PHP",
-        "updated_at": "2026-11-30T22:25:54Z",
+        "id": 1303201605,
+        "name": "wp-plugin-evaluator",
+        "full_name": "newlocalmedia/wp-plugin-evaluator",
+        "html_url": "https://github.com/newlocalmedia/wp-plugin-evaluator",
+        "description": "Interactive WordPress plugin evaluation scorecard — weighted go/no-go scoring for picking or rejecting plugins.",
+        "homepage": "https://newlocalmedia.github.io/wp-plugin-evaluator/",
+        "stargazers_count": 0,
+        "language": "HTML",
+        "updated_at": "2026-12-07T01:13:07Z",
         "fork": false,
         "archived": false,
         "owner": {
@@ -374,6 +356,24 @@
       "profile_url": "https://github.com/dknauss",
       "repos": [
         {
+          "id": 1419684099,
+          "name": "first-person-byline",
+          "full_name": "dknauss/first-person-byline",
+          "html_url": "https://github.com/dknauss/first-person-byline",
+          "description": null,
+          "homepage": null,
+          "stargazers_count": 0,
+          "language": "PHP",
+          "updated_at": "2026-12-02T05:43:21Z",
+          "fork": false,
+          "archived": false,
+          "owner": {
+            "login": "dknauss",
+            "avatar_url": "https://avatars.githubusercontent.com/u/273554?v=4",
+            "html_url": "https://github.com/dknauss"
+          }
+        },
+        {
           "id": 1478477962,
           "name": "dknauss",
           "full_name": "dknauss/dknauss",
@@ -382,7 +382,7 @@
           "homepage": null,
           "stargazers_count": 0,
           "language": null,
-          "updated_at": "2026-11-30T22:28:54Z",
+          "updated_at": "2026-12-02T06:44:07Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -400,7 +400,7 @@
           "homepage": "https://dknauss.github.io/cmt-gene-table/",
           "stargazers_count": 0,
           "language": "HTML",
-          "updated_at": "2026-11-23T23:30:14Z",
+          "updated_at": "2026-12-04T19:03:43Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -454,7 +454,7 @@
           "homepage": "https://dan.knauss.ca",
           "stargazers_count": 0,
           "language": "PHP",
-          "updated_at": "2026-11-17T20:10:28Z",
+          "updated_at": "2026-12-01T04:41:36Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -498,38 +498,20 @@
             "avatar_url": "https://avatars.githubusercontent.com/u/273554?v=4",
             "html_url": "https://github.com/dknauss"
           }
-        },
-        {
-          "id": 23970719,
-          "name": "newlocalmedia.github.io",
-          "full_name": "dknauss/newlocalmedia.github.io",
-          "html_url": "https://github.com/dknauss/newlocalmedia.github.io",
-          "description": null,
-          "homepage": null,
-          "stargazers_count": 1,
-          "language": "HTML",
-          "updated_at": "2025-02-24T05:01:41Z",
-          "fork": false,
-          "archived": false,
-          "owner": {
-            "login": "dknauss",
-            "avatar_url": "https://avatars.githubusercontent.com/u/273554?v=4",
-            "html_url": "https://github.com/dknauss"
-          }
         }
       ],
       "total_repos": 8,
-      "total_stars": 48,
+      "total_stars": 47,
       "latest_repo": {
-        "id": 1478477962,
-        "name": "dknauss",
-        "full_name": "dknauss/dknauss",
-        "html_url": "https://github.com/dknauss/dknauss",
-        "description": "Profile README",
-        "homepage": null,
+        "id": 1417756787,
+        "name": "cmt-gene-table",
+        "full_name": "dknauss/cmt-gene-table",
+        "html_url": "https://github.com/dknauss/cmt-gene-table",
+        "description": "Open table of genes linked to Charcot-Marie-Tooth disease and related inherited neuropathies, built from ClinGen and Mondo. Download as Excel, CSV or JSON; cite by DOI.",
+        "homepage": "https://dknauss.github.io/cmt-gene-table/",
         "stargazers_count": 0,
-        "language": null,
-        "updated_at": "2026-11-30T22:28:54Z",
+        "language": "HTML",
+        "updated_at": "2026-12-04T19:03:43Z",
         "fork": false,
         "archived": false,
         "owner": {
