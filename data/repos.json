@@ -1,10 +1,136 @@
 {
-  "generated_at": "2026-12-07T08:20:54.015Z",
+  "generated_at": "2026-12-08T02:06:55.251Z",
   "accounts": [
     {
       "user": "newlocalmedia",
       "profile_url": "https://github.com/newlocalmedia",
       "repos": [
+        {
+          "id": 1170971819,
+          "name": "ai-assisted-docs",
+          "full_name": "newlocalmedia/ai-assisted-docs",
+          "html_url": "https://github.com/newlocalmedia/ai-assisted-docs",
+          "description": "Methodology and process documentation for AI-assisted technical writing and review — a practical exploration.",
+          "homepage": "https://github.com/newlocalmedia/ai-assisted-docs",
+          "stargazers_count": 3,
+          "language": "Shell",
+          "updated_at": "2026-12-07T17:49:19Z",
+          "fork": false,
+          "archived": false,
+          "owner": {
+            "login": "newlocalmedia",
+            "avatar_url": "https://avatars.githubusercontent.com/u/63824114?v=4",
+            "html_url": "https://github.com/newlocalmedia"
+          }
+        },
+        {
+          "id": 1159501867,
+          "name": "wordpress-2fa-ecosystem",
+          "full_name": "newlocalmedia/wordpress-2fa-ecosystem",
+          "html_url": "https://github.com/newlocalmedia/wordpress-2fa-ecosystem",
+          "description": "Developer reference: how major WordPress 2FA plugins store secrets, detect users, and validate codes. Includes Sudo bridge examples for WP 2FA, Wordfence, and AIOS.",
+          "homepage": "https://github.com/newlocalmedia/wordpress-2fa-ecosystem",
+          "stargazers_count": 1,
+          "language": "PHP",
+          "updated_at": "2026-12-07T19:06:31Z",
+          "fork": false,
+          "archived": false,
+          "owner": {
+            "login": "newlocalmedia",
+            "avatar_url": "https://avatars.githubusercontent.com/u/63824114?v=4",
+            "html_url": "https://github.com/newlocalmedia"
+          }
+        },
+        {
+          "id": 1160457512,
+          "name": "wordpress-runbook-template",
+          "full_name": "newlocalmedia/wordpress-runbook-template",
+          "html_url": "https://github.com/newlocalmedia/wordpress-runbook-template",
+          "description": "WordPress operations runbook template: production procedures for deployment, maintenance, backup, incident response, and recovery.",
+          "homepage": "https://github.com/newlocalmedia/wordpress-runbook-template",
+          "stargazers_count": 4,
+          "language": null,
+          "updated_at": "2026-12-07T19:24:01Z",
+          "fork": false,
+          "archived": false,
+          "owner": {
+            "login": "newlocalmedia",
+            "avatar_url": "https://avatars.githubusercontent.com/u/63824114?v=4",
+            "html_url": "https://github.com/newlocalmedia"
+          }
+        },
+        {
+          "id": 1159560867,
+          "name": "wp-security-benchmark",
+          "full_name": "newlocalmedia/wp-security-benchmark",
+          "html_url": "https://github.com/newlocalmedia/wp-security-benchmark",
+          "description": "WordPress security benchmark: prescriptive full-stack hardening controls for current supported WordPress releases on Linux.",
+          "homepage": "https://github.com/newlocalmedia/wp-security-benchmark",
+          "stargazers_count": 3,
+          "language": null,
+          "updated_at": "2026-12-07T19:23:40Z",
+          "fork": false,
+          "archived": false,
+          "owner": {
+            "login": "newlocalmedia",
+            "avatar_url": "https://avatars.githubusercontent.com/u/63824114?v=4",
+            "html_url": "https://github.com/newlocalmedia"
+          }
+        },
+        {
+          "id": 1159682753,
+          "name": "wp-security-hardening-guide",
+          "full_name": "newlocalmedia/wp-security-hardening-guide",
+          "html_url": "https://github.com/newlocalmedia/wp-security-hardening-guide",
+          "description": "WordPress security architecture and hardening guide: enterprise practices for threat mitigation, authentication, and supply chain defense.",
+          "homepage": "https://github.com/newlocalmedia/wp-security-hardening-guide",
+          "stargazers_count": 3,
+          "language": null,
+          "updated_at": "2026-12-07T19:23:17Z",
+          "fork": false,
+          "archived": false,
+          "owner": {
+            "login": "newlocalmedia",
+            "avatar_url": "https://avatars.githubusercontent.com/u/63824114?v=4",
+            "html_url": "https://github.com/newlocalmedia"
+          }
+        },
+        {
+          "id": 1159560835,
+          "name": "wp-security-style-guide",
+          "full_name": "newlocalmedia/wp-security-style-guide",
+          "html_url": "https://github.com/newlocalmedia/wp-security-style-guide",
+          "description": "WordPress security style guide: terminology, voice, and editorial standards for accurate security communication.",
+          "homepage": "https://github.com/newlocalmedia/wp-security-style-guide",
+          "stargazers_count": 1,
+          "language": null,
+          "updated_at": "2026-12-07T19:22:55Z",
+          "fork": false,
+          "archived": false,
+          "owner": {
+            "login": "newlocalmedia",
+            "avatar_url": "https://avatars.githubusercontent.com/u/63824114?v=4",
+            "html_url": "https://github.com/newlocalmedia"
+          }
+        },
+        {
+          "id": 1221783215,
+          "name": "code-design-review-skills",
+          "full_name": "newlocalmedia/code-design-review-skills",
+          "html_url": "https://github.com/newlocalmedia/code-design-review-skills",
+          "description": "AI mentoring and philosophy review skills for simplicity-first software design.",
+          "homepage": "https://github.com/newlocalmedia/code-design-review-skills",
+          "stargazers_count": 0,
+          "language": null,
+          "updated_at": "2026-12-07T17:47:59Z",
+          "fork": false,
+          "archived": false,
+          "owner": {
+            "login": "newlocalmedia",
+            "avatar_url": "https://avatars.githubusercontent.com/u/63824114?v=4",
+            "html_url": "https://github.com/newlocalmedia"
+          }
+        },
         {
           "id": 1413001152,
           "name": "pullquote-demo",
@@ -24,42 +150,6 @@
           }
         },
         {
-          "id": 1303201605,
-          "name": "wp-plugin-evaluator",
-          "full_name": "newlocalmedia/wp-plugin-evaluator",
-          "html_url": "https://github.com/newlocalmedia/wp-plugin-evaluator",
-          "description": "Interactive WordPress plugin evaluation scorecard — weighted go/no-go scoring for picking or rejecting plugins.",
-          "homepage": "https://newlocalmedia.github.io/wp-plugin-evaluator/",
-          "stargazers_count": 0,
-          "language": "HTML",
-          "updated_at": "2026-12-07T01:13:07Z",
-          "fork": false,
-          "archived": false,
-          "owner": {
-            "login": "newlocalmedia",
-            "avatar_url": "https://avatars.githubusercontent.com/u/63824114?v=4",
-            "html_url": "https://github.com/newlocalmedia"
-          }
-        },
-        {
-          "id": 1221783215,
-          "name": "code-design-review-skills",
-          "full_name": "newlocalmedia/code-design-review-skills",
-          "html_url": "https://github.com/newlocalmedia/code-design-review-skills",
-          "description": "AI mentoring and philosophy review skills for simplicity-first software design.",
-          "homepage": "https://github.com/dknauss/code-design-review-skills",
-          "stargazers_count": 0,
-          "language": null,
-          "updated_at": "2026-11-30T22:17:55Z",
-          "fork": false,
-          "archived": false,
-          "owner": {
-            "login": "newlocalmedia",
-            "avatar_url": "https://avatars.githubusercontent.com/u/63824114?v=4",
-            "html_url": "https://github.com/newlocalmedia"
-          }
-        },
-        {
           "id": 1275800644,
           "name": "wp-texturize-inline-quote-fix",
           "full_name": "newlocalmedia/wp-texturize-inline-quote-fix",
@@ -69,6 +159,24 @@
           "stargazers_count": 0,
           "language": "PHP",
           "updated_at": "2026-12-07T01:41:58Z",
+          "fork": false,
+          "archived": false,
+          "owner": {
+            "login": "newlocalmedia",
+            "avatar_url": "https://avatars.githubusercontent.com/u/63824114?v=4",
+            "html_url": "https://github.com/newlocalmedia"
+          }
+        },
+        {
+          "id": 1303201605,
+          "name": "wp-plugin-evaluator",
+          "full_name": "newlocalmedia/wp-plugin-evaluator",
+          "html_url": "https://github.com/newlocalmedia/wp-plugin-evaluator",
+          "description": "Interactive WordPress plugin evaluation scorecard — weighted go/no-go scoring for picking or rejecting plugins.",
+          "homepage": "https://newlocalmedia.github.io/wp-plugin-evaluator/",
+          "stargazers_count": 0,
+          "language": "HTML",
+          "updated_at": "2026-12-07T01:13:07Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -132,42 +240,6 @@
           }
         },
         {
-          "id": 1159501867,
-          "name": "wordpress-2fa-ecosystem",
-          "full_name": "newlocalmedia/wordpress-2fa-ecosystem",
-          "html_url": "https://github.com/newlocalmedia/wordpress-2fa-ecosystem",
-          "description": "Developer reference: how major WordPress 2FA plugins store secrets, detect users, and validate codes. Includes Sudo bridge examples for WP 2FA, Wordfence, and AIOS.",
-          "homepage": "https://github.com/dknauss/wordpress-2fa-ecosystem",
-          "stargazers_count": 1,
-          "language": "PHP",
-          "updated_at": "2026-12-07T01:13:18Z",
-          "fork": false,
-          "archived": false,
-          "owner": {
-            "login": "newlocalmedia",
-            "avatar_url": "https://avatars.githubusercontent.com/u/63824114?v=4",
-            "html_url": "https://github.com/newlocalmedia"
-          }
-        },
-        {
-          "id": 1170971819,
-          "name": "ai-assisted-docs",
-          "full_name": "newlocalmedia/ai-assisted-docs",
-          "html_url": "https://github.com/newlocalmedia/ai-assisted-docs",
-          "description": "Methodology and process documentation for AI-assisted technical writing and review — a practical exploration.",
-          "homepage": "https://github.com/dknauss/ai-assisted-docs",
-          "stargazers_count": 3,
-          "language": "Shell",
-          "updated_at": "2026-12-07T01:42:09Z",
-          "fork": false,
-          "archived": false,
-          "owner": {
-            "login": "newlocalmedia",
-            "avatar_url": "https://avatars.githubusercontent.com/u/63824114?v=4",
-            "html_url": "https://github.com/newlocalmedia"
-          }
-        },
-        {
           "id": 1269513041,
           "name": "wp-perfopt-guide",
           "full_name": "newlocalmedia/wp-perfopt-guide",
@@ -186,78 +258,6 @@
           }
         },
         {
-          "id": 1160457512,
-          "name": "wordpress-runbook-template",
-          "full_name": "newlocalmedia/wordpress-runbook-template",
-          "html_url": "https://github.com/newlocalmedia/wordpress-runbook-template",
-          "description": "WordPress operations runbook template: production procedures for deployment, maintenance, backup, incident response, and recovery.",
-          "homepage": "https://github.com/dknauss/wordpress-runbook-template",
-          "stargazers_count": 4,
-          "language": null,
-          "updated_at": "2026-12-07T01:13:28Z",
-          "fork": false,
-          "archived": false,
-          "owner": {
-            "login": "newlocalmedia",
-            "avatar_url": "https://avatars.githubusercontent.com/u/63824114?v=4",
-            "html_url": "https://github.com/newlocalmedia"
-          }
-        },
-        {
-          "id": 1159560835,
-          "name": "wp-security-style-guide",
-          "full_name": "newlocalmedia/wp-security-style-guide",
-          "html_url": "https://github.com/newlocalmedia/wp-security-style-guide",
-          "description": "WordPress security style guide: terminology, voice, and editorial standards for accurate security communication.",
-          "homepage": "https://github.com/dknauss/wp-security-style-guide",
-          "stargazers_count": 1,
-          "language": null,
-          "updated_at": "2026-12-07T01:13:35Z",
-          "fork": false,
-          "archived": false,
-          "owner": {
-            "login": "newlocalmedia",
-            "avatar_url": "https://avatars.githubusercontent.com/u/63824114?v=4",
-            "html_url": "https://github.com/newlocalmedia"
-          }
-        },
-        {
-          "id": 1159560867,
-          "name": "wp-security-benchmark",
-          "full_name": "newlocalmedia/wp-security-benchmark",
-          "html_url": "https://github.com/newlocalmedia/wp-security-benchmark",
-          "description": "WordPress security benchmark: prescriptive full-stack hardening controls for current supported WordPress releases on Linux.",
-          "homepage": "https://github.com/dknauss/wp-security-benchmark",
-          "stargazers_count": 3,
-          "language": null,
-          "updated_at": "2026-12-07T01:13:40Z",
-          "fork": false,
-          "archived": false,
-          "owner": {
-            "login": "newlocalmedia",
-            "avatar_url": "https://avatars.githubusercontent.com/u/63824114?v=4",
-            "html_url": "https://github.com/newlocalmedia"
-          }
-        },
-        {
-          "id": 1159682753,
-          "name": "wp-security-hardening-guide",
-          "full_name": "newlocalmedia/wp-security-hardening-guide",
-          "html_url": "https://github.com/newlocalmedia/wp-security-hardening-guide",
-          "description": "WordPress security architecture and hardening guide: enterprise practices for threat mitigation, authentication, and supply chain defense.",
-          "homepage": "https://github.com/dknauss/wp-security-hardening-guide",
-          "stargazers_count": 3,
-          "language": null,
-          "updated_at": "2026-12-07T01:13:45Z",
-          "fork": false,
-          "archived": false,
-          "owner": {
-            "login": "newlocalmedia",
-            "avatar_url": "https://avatars.githubusercontent.com/u/63824114?v=4",
-            "html_url": "https://github.com/newlocalmedia"
-          }
-        },
-        {
           "id": 1264131469,
           "name": "Maestro",
           "full_name": "newlocalmedia/Maestro",
@@ -266,7 +266,7 @@
           "homepage": "https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/newlocalmedia/Maestro/main/playground/blueprint-stable.json",
           "stargazers_count": 3,
           "language": "PHP",
-          "updated_at": "2026-12-02T21:57:01Z",
+          "updated_at": "2026-12-07T16:35:10Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -284,7 +284,7 @@
           "homepage": "https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/newlocalmedia/Borges/main/playground/blueprint.json",
           "stargazers_count": 3,
           "language": "JavaScript",
-          "updated_at": "2026-12-02T06:33:34Z",
+          "updated_at": "2026-12-07T19:22:21Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -302,7 +302,7 @@
           "homepage": "https://newlocalmedia.github.io/projects/dknauss/Keel/",
           "stargazers_count": 3,
           "language": "PHP",
-          "updated_at": "2026-12-03T07:03:30Z",
+          "updated_at": "2026-12-07T18:56:22Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -333,15 +333,15 @@
       "total_repos": 18,
       "total_stars": 29,
       "latest_repo": {
-        "id": 1170971819,
-        "name": "ai-assisted-docs",
-        "full_name": "newlocalmedia/ai-assisted-docs",
-        "html_url": "https://github.com/newlocalmedia/ai-assisted-docs",
-        "description": "Methodology and process documentation for AI-assisted technical writing and review — a practical exploration.",
-        "homepage": "https://github.com/dknauss/ai-assisted-docs",
-        "stargazers_count": 3,
-        "language": "Shell",
-        "updated_at": "2026-12-07T01:42:09Z",
+        "id": 1160457512,
+        "name": "wordpress-runbook-template",
+        "full_name": "newlocalmedia/wordpress-runbook-template",
+        "html_url": "https://github.com/newlocalmedia/wordpress-runbook-template",
+        "description": "WordPress operations runbook template: production procedures for deployment, maintenance, backup, incident response, and recovery.",
+        "homepage": "https://github.com/newlocalmedia/wordpress-runbook-template",
+        "stargazers_count": 4,
+        "language": null,
+        "updated_at": "2026-12-07T19:24:01Z",
         "fork": false,
         "archived": false,
         "owner": {
@@ -355,6 +355,24 @@
       "user": "dknauss",
       "profile_url": "https://github.com/dknauss",
       "repos": [
+        {
+          "id": 1417756787,
+          "name": "cmt-gene-table",
+          "full_name": "dknauss/cmt-gene-table",
+          "html_url": "https://github.com/dknauss/cmt-gene-table",
+          "description": "Open table of genes linked to Charcot-Marie-Tooth disease and related inherited neuropathies, built from ClinGen and Mondo. Download as Excel, CSV or JSON; cite by DOI.",
+          "homepage": "https://dknauss.github.io/cmt-gene-table/",
+          "stargazers_count": 1,
+          "language": "HTML",
+          "updated_at": "2026-12-08T01:46:04Z",
+          "fork": false,
+          "archived": false,
+          "owner": {
+            "login": "dknauss",
+            "avatar_url": "https://avatars.githubusercontent.com/u/273554?v=4",
+            "html_url": "https://github.com/dknauss"
+          }
+        },
         {
           "id": 1419684099,
           "name": "first-person-byline",
@@ -382,25 +400,7 @@
           "homepage": null,
           "stargazers_count": 0,
           "language": null,
-          "updated_at": "2026-12-02T06:44:07Z",
-          "fork": false,
-          "archived": false,
-          "owner": {
-            "login": "dknauss",
-            "avatar_url": "https://avatars.githubusercontent.com/u/273554?v=4",
-            "html_url": "https://github.com/dknauss"
-          }
-        },
-        {
-          "id": 1417756787,
-          "name": "cmt-gene-table",
-          "full_name": "dknauss/cmt-gene-table",
-          "html_url": "https://github.com/dknauss/cmt-gene-table",
-          "description": "Open table of genes linked to Charcot-Marie-Tooth disease and related inherited neuropathies, built from ClinGen and Mondo. Download as Excel, CSV or JSON; cite by DOI.",
-          "homepage": "https://dknauss.github.io/cmt-gene-table/",
-          "stargazers_count": 0,
-          "language": "HTML",
-          "updated_at": "2026-12-07T04:00:24Z",
+          "updated_at": "2026-12-07T19:31:48Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -454,7 +454,7 @@
           "homepage": "https://dan.knauss.ca",
           "stargazers_count": 0,
           "language": "PHP",
-          "updated_at": "2026-12-07T04:07:28Z",
+          "updated_at": "2026-12-07T19:21:57Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -472,7 +472,7 @@
           "homepage": null,
           "stargazers_count": 0,
           "language": "PHP",
-          "updated_at": "2026-11-17T00:00:11Z",
+          "updated_at": "2026-12-07T19:21:26Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -501,17 +501,17 @@
         }
       ],
       "total_repos": 8,
-      "total_stars": 47,
+      "total_stars": 48,
       "latest_repo": {
-        "id": 1175597908,
-        "name": "author-identity",
-        "full_name": "dknauss/author-identity",
-        "html_url": "https://github.com/dknauss/author-identity",
-        "description": "Structured author identity that travels with the work — across feeds, search, the fediverse, and AI — from one source of truth in WordPress.",
-        "homepage": "https://dan.knauss.ca",
-        "stargazers_count": 0,
-        "language": "PHP",
-        "updated_at": "2026-12-07T04:07:28Z",
+        "id": 1417756787,
+        "name": "cmt-gene-table",
+        "full_name": "dknauss/cmt-gene-table",
+        "html_url": "https://github.com/dknauss/cmt-gene-table",
+        "description": "Open table of genes linked to Charcot-Marie-Tooth disease and related inherited neuropathies, built from ClinGen and Mondo. Download as Excel, CSV or JSON; cite by DOI.",
+        "homepage": "https://dknauss.github.io/cmt-gene-table/",
+        "stargazers_count": 1,
+        "language": "HTML",
+        "updated_at": "2026-12-08T01:46:04Z",
         "fork": false,
         "archived": false,
         "owner": {
