@@ -2,19 +2,19 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://newlocalmedia.github.io/</loc>
-    <lastmod>2026-12-08T18:35:31.571Z</lastmod>
+    <lastmod>2026-12-09T11:31:19.177Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newlocalmedia.github.io/projects/</loc>
-    <lastmod>2026-12-08T18:23:18Z</lastmod>
+    <lastmod>2026-12-09T07:23:40Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://newlocalmedia.github.io/projects/newlocalmedia/</loc>
-    <lastmod>2026-12-08T18:23:18Z</lastmod>
+    <lastmod>2026-12-09T07:23:40Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -104,13 +104,13 @@
   </url>
   <url>
     <loc>https://newlocalmedia.github.io/projects/newlocalmedia/borges-bibliography-builder/</loc>
-    <lastmod>2026-12-08T18:23:18Z</lastmod>
+    <lastmod>2026-12-09T07:23:40Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://newlocalmedia.github.io/projects/newlocalmedia/admin-menu-maestro/</loc>
-    <lastmod>2026-12-08T18:15:26Z</lastmod>
+    <lastmod>2026-12-08T20:47:55Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
