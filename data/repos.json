@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:37:25.628Z",
+  "generated_at": "2026-12-16T21:07:32.402Z",
   "accounts": [
     {
       "user": "newlocalmedia",
@@ -364,7 +364,7 @@
           "homepage": "https://dknauss.github.io/cmt-gene-table/",
           "stargazers_count": 1,
           "language": "Python",
-          "updated_at": "2026-12-14T20:30:30Z",
+          "updated_at": "2026-12-16T18:25:12Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -511,7 +511,7 @@
         "homepage": "https://dknauss.github.io/cmt-gene-table/",
         "stargazers_count": 1,
         "language": "Python",
-        "updated_at": "2026-12-14T20:30:30Z",
+        "updated_at": "2026-12-16T18:25:12Z",
         "fork": false,
         "archived": false,
         "owner": {
