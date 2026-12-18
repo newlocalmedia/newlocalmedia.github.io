@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:52:29.538Z",
+  "generated_at": "2026-12-18T22:02:40.112Z",
   "accounts": [
     {
       "user": "newlocalmedia",
@@ -14,7 +14,7 @@
           "homepage": "https://newlocalmedia.github.io/projects/dknauss/Keel/",
           "stargazers_count": 4,
           "language": "PHP",
-          "updated_at": "2026-12-12T13:50:58Z",
+          "updated_at": "2026-12-18T16:23:32Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -158,7 +158,7 @@
           "homepage": null,
           "stargazers_count": 0,
           "language": "JavaScript",
-          "updated_at": "2026-12-07T01:13:02Z",
+          "updated_at": "2026-12-18T14:57:24Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -212,7 +212,7 @@
           "homepage": "https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/dknauss/Require-Email-2FA/main/playground/demo-blueprint.json",
           "stargazers_count": 3,
           "language": "PHP",
-          "updated_at": "2026-12-15T12:23:16Z",
+          "updated_at": "2026-12-18T15:00:20Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -248,7 +248,7 @@
           "homepage": null,
           "stargazers_count": 1,
           "language": "PHP",
-          "updated_at": "2026-12-07T01:15:01Z",
+          "updated_at": "2026-12-18T14:57:16Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -284,7 +284,7 @@
           "homepage": "https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/newlocalmedia/Maestro/main/playground/blueprint-stable.json",
           "stargazers_count": 3,
           "language": "PHP",
-          "updated_at": "2026-12-14T16:34:27Z",
+          "updated_at": "2026-12-18T17:14:07Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -302,7 +302,7 @@
           "homepage": "https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/newlocalmedia/Borges/main/playground/blueprint.json",
           "stargazers_count": 3,
           "language": "JavaScript",
-          "updated_at": "2026-12-17T14:36:06Z",
+          "updated_at": "2026-12-18T17:38:34Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -341,7 +341,7 @@
         "homepage": "https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/newlocalmedia/Borges/main/playground/blueprint.json",
         "stargazers_count": 3,
         "language": "JavaScript",
-        "updated_at": "2026-12-17T14:36:06Z",
+        "updated_at": "2026-12-18T17:38:34Z",
         "fork": false,
         "archived": false,
         "owner": {
@@ -454,7 +454,7 @@
           "homepage": "https://dan.knauss.ca",
           "stargazers_count": 0,
           "language": "PHP",
-          "updated_at": "2026-12-07T19:21:57Z",
+          "updated_at": "2026-12-18T15:09:26Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -503,15 +503,15 @@
       "total_repos": 8,
       "total_stars": 48,
       "latest_repo": {
-        "id": 1417756787,
-        "name": "cmt-gene-table",
-        "full_name": "dknauss/cmt-gene-table",
-        "html_url": "https://github.com/dknauss/cmt-gene-table",
-        "description": "Open table of genes linked to Charcot-Marie-Tooth disease and related inherited neuropathies, built from ClinGen and Mondo. Download as Excel, CSV or JSON; cite by DOI.",
-        "homepage": "https://dknauss.github.io/cmt-gene-table/",
-        "stargazers_count": 1,
-        "language": "Python",
-        "updated_at": "2026-12-17T04:17:27Z",
+        "id": 1175597908,
+        "name": "author-identity",
+        "full_name": "dknauss/author-identity",
+        "html_url": "https://github.com/dknauss/author-identity",
+        "description": "Structured author identity that travels with the work — across feeds, search, the fediverse, and AI — from one source of truth in WordPress.",
+        "homepage": "https://dan.knauss.ca",
+        "stargazers_count": 0,
+        "language": "PHP",
+        "updated_at": "2026-12-18T15:09:26Z",
         "fork": false,
         "archived": false,
         "owner": {
