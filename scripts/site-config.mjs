@@ -7,13 +7,13 @@ export const HOME_TITLE = `${SITE_NAME} | ${ORGANIZATION_NAME}`;
 export const HOME_DESCRIPTION = 'Curated open-source projects from New Local Media and Dan Knauss on WordPress security, technical docs, identity, automation, and experiments.';
 export const PROJECTS_INDEX_DESCRIPTION = 'Browse project directories and curated pages from New Local Media and Dan Knauss, including WordPress security, docs, identity, automation, and experiments.';
 
-export const LEAD_REPO = 'dknauss/Keel';
+export const LEAD_REPO = 'newlocalmedia/Keel';
 export const AI_DOCS_GROUP = [
-  'dknauss/ai-assisted-docs',
-  'dknauss/wordpress-runbook-template',
-  'dknauss/wp-security-hardening-guide',
-  'dknauss/wp-security-benchmark',
-  'dknauss/wp-security-style-guide'
+  'newlocalmedia/ai-assisted-docs',
+  'newlocalmedia/wordpress-runbook-template',
+  'newlocalmedia/wp-security-hardening-guide',
+  'newlocalmedia/wp-security-benchmark',
+  'newlocalmedia/wp-security-style-guide'
 ];
 export const SPOTLIGHT = [
   'newlocalmedia/capm-for-agencies',
@@ -22,15 +22,15 @@ export const SPOTLIGHT = [
 export const SELECTED = [
   'dknauss/Sudo',
   'dknauss/fedibots',
-  'dknauss/wordpress-2fa-ecosystem',
+  'newlocalmedia/wordpress-2fa-ecosystem',
   'dknauss/the-drafting-table'
 ];
 export const SHOWCASE = [
   'dknauss/Dirtbag'
 ];
 export const BLOCKS_SHOWCASE = [
-  'dknauss/Borges',
-  'dknauss/Maestro'
+  'newlocalmedia/Borges',
+  'newlocalmedia/Maestro'
 ];
 
 export const CURATED_REPOS = [LEAD_REPO, ...AI_DOCS_GROUP, ...SHOWCASE, ...SPOTLIGHT, ...SELECTED, ...BLOCKS_SHOWCASE];
@@ -76,18 +76,19 @@ export const SECTION_META = {
 };
 
 export const PROJECT_META = {
-  'dknauss/Keel': {
+  'newlocalmedia/Keel': {
+    legacyOwners: ['dknauss'],
     displayTitle: 'Keel',
     pageTitle: 'Keel ⛵',
     schemaType: 'SoftwareSourceCode',
-    release: { tag: 'v0.8.0', url: 'https://github.com/dknauss/Keel/releases/tag/v0.8.0' },
+    release: { tag: 'v0.8.0', url: 'https://github.com/newlocalmedia/Keel/releases/tag/v0.8.0' },
     tests: 'PHP 7.4–8.5 CI; live WordPress 6.4–7.2-alpha single-site, multisite, and installer matrices',
-    license: { label: 'GPL-2.0-or-later', url: 'https://github.com/dknauss/Keel/blob/main/LICENSE' },
+    license: { label: 'GPL-2.0-or-later', url: 'https://github.com/newlocalmedia/Keel/blob/main/LICENSE' },
     homepage: 'https://wordpress.org/plugins/keel-defaults/',
     homepageLabel: 'WordPress.org',
     detailLinksLabel: 'WordPress.org',
-    playground: 'https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/dknauss/Keel/main/playground/blueprint-stable.json',
-    targetProduct: 'https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/dknauss/Keel/main/playground/blueprint-stable.json',
+    playground: 'https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/newlocalmedia/Keel/main/playground/blueprint-stable.json',
+    targetProduct: 'https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/newlocalmedia/Keel/main/playground/blueprint-stable.json',
     extraLinks: [
       { label: 'WordPress.org', heroLabel: '🔌 WordPress.org', heroAfterRelease: true, url: 'https://wordpress.org/plugins/keel-defaults/' }
     ],
@@ -122,19 +123,19 @@ export const PROJECT_META = {
     subfocus: 'Version 0.8.0: 42 configurable settings, Site Health reports that attribute autoload and cron pressure, multisite policy, and deliberate installation of same-line WordPress security patches.',
     subfocusHtml: '<strong>Version 0.8.0:</strong> 42 configurable settings, Site Health reports that attribute autoload and cron pressure, multisite policy, and deliberate installation of same-line WordPress security patches.',
     screenshots: [
-      { url: 'https://raw.githubusercontent.com/dknauss/Keel/v0.8.0/.wordpress-org/screenshot-1.png', alt: 'Site Health reports WordPress 6.9.6 as insecure, names 6.9.10 as the fix on its own line, lists the three offered releases with the one WordPress would install, and offers to install 6.9.10.', caption: 'See whether the installed WordPress release is vulnerable, which same-line release fixes it, what core would choose, and whether Keel can install the patch.' },
-      { url: 'https://raw.githubusercontent.com/dknauss/Keel/v0.8.0/docs/review/autoload-attribution-2026-10-21.png', alt: 'Site Health table of the ten largest observed autoloaded options with byte sizes, probable owners and confidence, collected without option values.', caption: 'New in 0.8.0: find the largest autoloaded options, a probable owner and how confident that attribution is.' },
-      { url: 'https://raw.githubusercontent.com/dknauss/Keel/v0.8.0/.wordpress-org/screenshot-4.png', alt: 'Settings → Site Defaults showing each Keel setting with an explanation beside it.', caption: 'Review and adjust every setting under Settings → Site Defaults.' },
-      { url: 'https://raw.githubusercontent.com/dknauss/Keel/v0.8.0/.wordpress-org/screenshot-5.png', alt: 'Network Admin policy screen where a Super Admin decides selected Keel settings for every site, with a summary of settings locked by wp-config.php.', caption: 'Decide selected settings for a whole multisite network; lifting the policy restores each site’s own choice.' },
-      { url: 'https://raw.githubusercontent.com/dknauss/Keel/v0.8.0/.wordpress-org/screenshot-2.png', alt: 'The Keel Passwords help tab explains password length and breach screening without composition rules.', caption: 'Read the exact privacy and failure behaviour of password breach screening.' },
-      { url: 'https://raw.githubusercontent.com/dknauss/Keel/v0.8.0/.wordpress-org/screenshot-3.png', alt: 'Site Health Info lists every Keel setting and its current state, grouped by category.', caption: 'Copy or review the site’s complete Keel posture from Site Health Info.' }
+      { url: 'https://raw.githubusercontent.com/newlocalmedia/Keel/v0.8.0/.wordpress-org/screenshot-1.png', alt: 'Site Health reports WordPress 6.9.6 as insecure, names 6.9.10 as the fix on its own line, lists the three offered releases with the one WordPress would install, and offers to install 6.9.10.', caption: 'See whether the installed WordPress release is vulnerable, which same-line release fixes it, what core would choose, and whether Keel can install the patch.' },
+      { url: 'https://raw.githubusercontent.com/newlocalmedia/Keel/v0.8.0/docs/review/autoload-attribution-2026-10-21.png', alt: 'Site Health table of the ten largest observed autoloaded options with byte sizes, probable owners and confidence, collected without option values.', caption: 'New in 0.8.0: find the largest autoloaded options, a probable owner and how confident that attribution is.' },
+      { url: 'https://raw.githubusercontent.com/newlocalmedia/Keel/v0.8.0/.wordpress-org/screenshot-4.png', alt: 'Settings → Site Defaults showing each Keel setting with an explanation beside it.', caption: 'Review and adjust every setting under Settings → Site Defaults.' },
+      { url: 'https://raw.githubusercontent.com/newlocalmedia/Keel/v0.8.0/.wordpress-org/screenshot-5.png', alt: 'Network Admin policy screen where a Super Admin decides selected Keel settings for every site, with a summary of settings locked by wp-config.php.', caption: 'Decide selected settings for a whole multisite network; lifting the policy restores each site’s own choice.' },
+      { url: 'https://raw.githubusercontent.com/newlocalmedia/Keel/v0.8.0/.wordpress-org/screenshot-2.png', alt: 'The Keel Passwords help tab explains password length and breach screening without composition rules.', caption: 'Read the exact privacy and failure behaviour of password breach screening.' },
+      { url: 'https://raw.githubusercontent.com/newlocalmedia/Keel/v0.8.0/.wordpress-org/screenshot-3.png', alt: 'Site Health Info lists every Keel setting and its current state, grouped by category.', caption: 'Copy or review the site’s complete Keel posture from Site Health Info.' }
     ],
     docs: [
-      { label: 'README', description: 'What Keel does, how it is built, and how it compares to the alternatives.', url: 'https://github.com/dknauss/Keel/blob/main/README.md' },
-      { label: 'Competitive Teardown Matrix', description: 'Nine of the most-installed “disable it” plugins measured by live HTTP and PHP probes rather than readme claims — including where Keel makes a deliberate trade.', url: 'https://github.com/dknauss/Keel/blob/main/docs/competitive-teardown-matrix.md' },
-      { label: 'WordPress Default Settings', description: 'Every default Keel can set, what WordPress does without it, and why the opinion is worth having.', url: 'https://github.com/dknauss/Keel/blob/main/docs/wordpress-default-settings.md' },
-      { label: 'Environment Detection', description: 'How Keel decides what is safe to seed on a given install, including multisite-aware behaviour.', url: 'https://github.com/dknauss/Keel/blob/main/docs/environment-detection.md' },
-      { label: 'Roadmap', description: 'Shipped and planned releases, and what has to be true before each step.', url: 'https://github.com/dknauss/Keel/blob/main/ROADMAP.md' }
+      { label: 'README', description: 'What Keel does, how it is built, and how it compares to the alternatives.', url: 'https://github.com/newlocalmedia/Keel/blob/main/README.md' },
+      { label: 'Competitive Teardown Matrix', description: 'Nine of the most-installed “disable it” plugins measured by live HTTP and PHP probes rather than readme claims — including where Keel makes a deliberate trade.', url: 'https://github.com/newlocalmedia/Keel/blob/main/docs/competitive-teardown-matrix.md' },
+      { label: 'WordPress Default Settings', description: 'Every default Keel can set, what WordPress does without it, and why the opinion is worth having.', url: 'https://github.com/newlocalmedia/Keel/blob/main/docs/wordpress-default-settings.md' },
+      { label: 'Environment Detection', description: 'How Keel decides what is safe to seed on a given install, including multisite-aware behaviour.', url: 'https://github.com/newlocalmedia/Keel/blob/main/docs/environment-detection.md' },
+      { label: 'Roadmap', description: 'Shipped and planned releases, and what has to be true before each step.', url: 'https://github.com/newlocalmedia/Keel/blob/main/ROADMAP.md' }
     ]
   },
   'dknauss/Sudo': {
@@ -193,16 +194,17 @@ export const PROJECT_META = {
     ],
     relatedProjects: [
       {
-        fullName: 'dknauss/wordpress-2fa-ecosystem',
+        fullName: 'newlocalmedia/wordpress-2fa-ecosystem',
         label: 'WordPress 2FA Ecosystem',
         description: 'Reference mapping how major WordPress 2FA plugins store secrets, detect users, and validate codes — the bridge guide for Sudo 2FA integration.'
       }
     ]
   },
-  'dknauss/ai-assisted-docs': {
+  'newlocalmedia/ai-assisted-docs': {
+    legacyOwners: ['dknauss'],
     displayTitle: 'AI-Assisted Docs',
     schemaType: 'TechArticle',
-    license: { label: 'CC BY-SA 4.0', url: 'https://github.com/dknauss/ai-assisted-docs/blob/main/LICENSE' },
+    license: { label: 'CC BY-SA 4.0', url: 'https://github.com/newlocalmedia/ai-assisted-docs/blob/main/LICENSE' },
     seoDescription: 'Methodology and process docs for AI-assisted technical writing and review that increase rigor, accuracy, and editorial judgment.',
     summary: 'Methodology and process documentation for AI-assisted technical writing and review — a practical exploration of how AI can help without sacrificing rigor, accuracy, or editorial judgment.',
     whyHeading: 'Build an Agentic Editorial Team',
@@ -219,12 +221,12 @@ export const PROJECT_META = {
     subfocus: 'Agentic tools and processes to help humans write, review, and maintain technical documentation. Don\u2019t sacrifice \u2014 increase \u2014 your rigor, accuracy, and editorial judgment.',
     subfocusHtml: 'Agentic tools and processes to help humans write, review, and maintain technical documentation. Don\u2019t sacrifice \u2014 <em>increase</em> \u2014 your rigor, accuracy, and editorial judgment.',
     docs: [
-      { label: 'README', description: 'Overview of the methodology, agent roles, and how to use this repository.', url: 'https://github.com/dknauss/ai-assisted-docs/blob/main/README.md' },
-      { label: 'AGENTS.md', description: 'Agent configuration, roles, and capabilities for the editorial review team.', url: 'https://github.com/dknauss/ai-assisted-docs/blob/main/AGENTS.md' },
-      { label: 'Review Methodology', description: 'How multi-model editorial review works \u2014 rounds, synthesis, and audit trails.', url: 'https://github.com/dknauss/ai-assisted-docs/blob/main/reviews/README.md' },
-      { label: 'Architecture', description: 'Technical architecture of the multi-model documentation review pipeline.', url: 'https://github.com/dknauss/ai-assisted-docs/blob/main/.planning/codebase/ARCHITECTURE.md' },
-      { label: 'WordPress Docs Skills', description: 'Reusable agent skill configurations for WordPress documentation tasks.', url: 'https://github.com/dknauss/ai-assisted-docs/tree/main/wp-docs-skills' },
-      { label: 'BDD Scenarios', description: 'Behavior-driven test scenarios for researching, reviewing, and validating technical docs.', url: 'https://github.com/dknauss/ai-assisted-docs/tree/main/scenarios' }
+      { label: 'README', description: 'Overview of the methodology, agent roles, and how to use this repository.', url: 'https://github.com/newlocalmedia/ai-assisted-docs/blob/main/README.md' },
+      { label: 'AGENTS.md', description: 'Agent configuration, roles, and capabilities for the editorial review team.', url: 'https://github.com/newlocalmedia/ai-assisted-docs/blob/main/AGENTS.md' },
+      { label: 'Review Methodology', description: 'How multi-model editorial review works \u2014 rounds, synthesis, and audit trails.', url: 'https://github.com/newlocalmedia/ai-assisted-docs/blob/main/reviews/README.md' },
+      { label: 'Architecture', description: 'Technical architecture of the multi-model documentation review pipeline.', url: 'https://github.com/newlocalmedia/ai-assisted-docs/blob/main/.planning/codebase/ARCHITECTURE.md' },
+      { label: 'WordPress Docs Skills', description: 'Reusable agent skill configurations for WordPress documentation tasks.', url: 'https://github.com/newlocalmedia/ai-assisted-docs/tree/main/wp-docs-skills' },
+      { label: 'BDD Scenarios', description: 'Behavior-driven test scenarios for researching, reviewing, and validating technical docs.', url: 'https://github.com/newlocalmedia/ai-assisted-docs/tree/main/scenarios' }
     ],
     quote: {
       text: 'The tech writer isn\u2019t being replaced by AI, but rather augmented by AI as a co-partner in developing documentation.',
@@ -233,11 +235,12 @@ export const PROJECT_META = {
       leftColumn: true
     }
   },
-  'dknauss/wordpress-runbook-template': {
+  'newlocalmedia/wordpress-runbook-template': {
+    legacyOwners: ['dknauss'],
     displayTitle: 'WordPress Runbook Template',
     schemaType: 'TechArticle',
-    release: { tag: 'v3.1.1', url: 'https://github.com/dknauss/wordpress-runbook-template/releases/tag/v3.1.1' },
-    license: { label: 'CC BY-SA 4.0', url: 'https://github.com/dknauss/wordpress-runbook-template/blob/main/LICENSE' },
+    release: { tag: 'v3.1.1', url: 'https://github.com/newlocalmedia/wordpress-runbook-template/releases/tag/v3.1.1' },
+    license: { label: 'CC BY-SA 4.0', url: 'https://github.com/newlocalmedia/wordpress-runbook-template/blob/main/LICENSE' },
     downloadCta: 'Get the Runbook \uD83C\uDFC3',
     whyHeading: 'Run WordPress with a Playbook',
     narrativeHtml: [
@@ -285,17 +288,18 @@ export const PROJECT_META = {
     focus: 'How Do I Do It?',
     subfocus: 'A runbook template for real operational work: numbered steps, expected outcomes, rollback paths, and copy-pasteable procedures for WordPress environments.',
     downloads: [
-      { label: 'PDF',      url: 'https://raw.githubusercontent.com/dknauss/wordpress-runbook-template/main/WP-Operations-Runbook.pdf' },
-      { label: 'DOCX',     url: 'https://raw.githubusercontent.com/dknauss/wordpress-runbook-template/main/WP-Operations-Runbook.docx' },
-      { label: 'EPUB',     url: 'https://raw.githubusercontent.com/dknauss/wordpress-runbook-template/main/WP-Operations-Runbook.epub' },
-      { label: 'Markdown', url: 'https://raw.githubusercontent.com/dknauss/wordpress-runbook-template/main/WP-Operations-Runbook.md' }
+      { label: 'PDF',      url: 'https://raw.githubusercontent.com/newlocalmedia/wordpress-runbook-template/main/WP-Operations-Runbook.pdf' },
+      { label: 'DOCX',     url: 'https://raw.githubusercontent.com/newlocalmedia/wordpress-runbook-template/main/WP-Operations-Runbook.docx' },
+      { label: 'EPUB',     url: 'https://raw.githubusercontent.com/newlocalmedia/wordpress-runbook-template/main/WP-Operations-Runbook.epub' },
+      { label: 'Markdown', url: 'https://raw.githubusercontent.com/newlocalmedia/wordpress-runbook-template/main/WP-Operations-Runbook.md' }
     ]
   },
-  'dknauss/wp-security-hardening-guide': {
+  'newlocalmedia/wp-security-hardening-guide': {
+    legacyOwners: ['dknauss'],
     displayTitle: 'WordPress Security Hardening Guide',
     schemaType: 'TechArticle',
-    release: { tag: 'v1.1.1', url: 'https://github.com/dknauss/wp-security-hardening-guide/releases/tag/v1.1.1' },
-    license: { label: 'CC BY-SA 4.0', url: 'https://github.com/dknauss/wp-security-hardening-guide/blob/main/LICENSE' },
+    release: { tag: 'v1.1.1', url: 'https://github.com/newlocalmedia/wp-security-hardening-guide/releases/tag/v1.1.1' },
+    license: { label: 'CC BY-SA 4.0', url: 'https://github.com/newlocalmedia/wp-security-hardening-guide/blob/main/LICENSE' },
     downloadCta: 'Get the Guide 📘',
     whyHeading: 'Design a Defensible WordPress Stack',
     narrativeHtml: [
@@ -325,17 +329,18 @@ export const PROJECT_META = {
     focus: 'What Should You Implement — and Why?',
     subfocus: 'Threat context, architecture guidance, and practical hardening advice for modern WordPress stacks.',
     downloads: [
-      { label: 'PDF',      url: 'https://raw.githubusercontent.com/dknauss/wp-security-hardening-guide/main/WordPress-Security-Hardening-Guide.pdf' },
-      { label: 'DOCX',     url: 'https://raw.githubusercontent.com/dknauss/wp-security-hardening-guide/main/WordPress-Security-Hardening-Guide.docx' },
-      { label: 'EPUB',     url: 'https://raw.githubusercontent.com/dknauss/wp-security-hardening-guide/main/WordPress-Security-Hardening-Guide.epub' },
-      { label: 'Markdown', url: 'https://raw.githubusercontent.com/dknauss/wp-security-hardening-guide/main/WordPress-Security-Hardening-Guide.md' }
+      { label: 'PDF',      url: 'https://raw.githubusercontent.com/newlocalmedia/wp-security-hardening-guide/main/WordPress-Security-Hardening-Guide.pdf' },
+      { label: 'DOCX',     url: 'https://raw.githubusercontent.com/newlocalmedia/wp-security-hardening-guide/main/WordPress-Security-Hardening-Guide.docx' },
+      { label: 'EPUB',     url: 'https://raw.githubusercontent.com/newlocalmedia/wp-security-hardening-guide/main/WordPress-Security-Hardening-Guide.epub' },
+      { label: 'Markdown', url: 'https://raw.githubusercontent.com/newlocalmedia/wp-security-hardening-guide/main/WordPress-Security-Hardening-Guide.md' }
     ]
   },
-  'dknauss/wp-security-benchmark': {
+  'newlocalmedia/wp-security-benchmark': {
+    legacyOwners: ['dknauss'],
     displayTitle: 'WordPress Security Benchmark',
     schemaType: 'TechArticle',
-    release: { tag: 'v1.1.1', url: 'https://github.com/dknauss/wp-security-benchmark/releases/tag/v1.1.1' },
-    license: { label: 'CC BY-SA 4.0', url: 'https://github.com/dknauss/wp-security-benchmark/blob/main/LICENSE' },
+    release: { tag: 'v1.1.1', url: 'https://github.com/newlocalmedia/wp-security-benchmark/releases/tag/v1.1.1' },
+    license: { label: 'CC BY-SA 4.0', url: 'https://github.com/newlocalmedia/wp-security-benchmark/blob/main/LICENSE' },
     downloadCta: '📏 Get the Benchmark',
     summary: 'WordPress security benchmark: prescriptive full-stack hardening controls for current supported WordPress releases on the LEMP/LAMP stack.',
     whyHeading: 'Audit the Stack Control by Control',
@@ -353,17 +358,18 @@ export const PROJECT_META = {
     focus: 'What Do You Verify?',
     subfocus: 'A prescriptive benchmark with pass-fail controls, audit commands, remediation steps, and target versions for current supported stacks.',
     downloads: [
-      { label: 'PDF',      url: 'https://raw.githubusercontent.com/dknauss/wp-security-benchmark/main/WordPress-Security-Benchmark.pdf' },
-      { label: 'DOCX',     url: 'https://raw.githubusercontent.com/dknauss/wp-security-benchmark/main/WordPress-Security-Benchmark.docx' },
-      { label: 'EPUB',     url: 'https://raw.githubusercontent.com/dknauss/wp-security-benchmark/main/WordPress-Security-Benchmark.epub' },
-      { label: 'Markdown', url: 'https://raw.githubusercontent.com/dknauss/wp-security-benchmark/main/WordPress-Security-Benchmark.md' }
+      { label: 'PDF',      url: 'https://raw.githubusercontent.com/newlocalmedia/wp-security-benchmark/main/WordPress-Security-Benchmark.pdf' },
+      { label: 'DOCX',     url: 'https://raw.githubusercontent.com/newlocalmedia/wp-security-benchmark/main/WordPress-Security-Benchmark.docx' },
+      { label: 'EPUB',     url: 'https://raw.githubusercontent.com/newlocalmedia/wp-security-benchmark/main/WordPress-Security-Benchmark.epub' },
+      { label: 'Markdown', url: 'https://raw.githubusercontent.com/newlocalmedia/wp-security-benchmark/main/WordPress-Security-Benchmark.md' }
     ]
   },
-  'dknauss/wp-security-style-guide': {
+  'newlocalmedia/wp-security-style-guide': {
+    legacyOwners: ['dknauss'],
     displayTitle: 'WordPress Security Style Guide',
     schemaType: 'TechArticle',
-    release: { tag: 'v1.2.1', url: 'https://github.com/dknauss/wp-security-style-guide/releases/tag/v1.2.1' },
-    license: { label: 'CC BY-SA 4.0', url: 'https://github.com/dknauss/wp-security-style-guide/blob/main/LICENSE' },
+    release: { tag: 'v1.2.1', url: 'https://github.com/newlocalmedia/wp-security-style-guide/releases/tag/v1.2.1' },
+    license: { label: 'CC BY-SA 4.0', url: 'https://github.com/newlocalmedia/wp-security-style-guide/blob/main/LICENSE' },
     whyHeading: 'Write About Security Without FUD',
     narrativeHtml: [
       'For open source software providers, this editorial reference answers the question, <strong>”How should I write about security?”</strong> It sets voice, tone, terminology, and technical formatting rules for people communicating about risk and vulnerability, with a special emphasis on the WordPress ecosystem. Build trust. Reduce fear, uncertainty, and doubt (FUD).',
@@ -381,10 +387,10 @@ export const PROJECT_META = {
     focus: 'How Do You Write About Security, Risk, and Vulnerability?',
     subfocus: 'Following these editorial standards for voice, tone, terminology, formatting, and responsible vulnerability disclosure will improve how you communicate about security in WordPress or any open source software.',
     downloads: [
-      { label: 'PDF',      url: 'https://raw.githubusercontent.com/dknauss/wp-security-style-guide/main/WP-Security-Style-Guide.pdf' },
-      { label: 'DOCX',     url: 'https://raw.githubusercontent.com/dknauss/wp-security-style-guide/main/WP-Security-Style-Guide.docx' },
-      { label: 'EPUB',     url: 'https://raw.githubusercontent.com/dknauss/wp-security-style-guide/main/WP-Security-Style-Guide.epub' },
-      { label: 'Markdown', url: 'https://raw.githubusercontent.com/dknauss/wp-security-style-guide/main/WP-Security-Style-Guide.md' }
+      { label: 'PDF',      url: 'https://raw.githubusercontent.com/newlocalmedia/wp-security-style-guide/main/WP-Security-Style-Guide.pdf' },
+      { label: 'DOCX',     url: 'https://raw.githubusercontent.com/newlocalmedia/wp-security-style-guide/main/WP-Security-Style-Guide.docx' },
+      { label: 'EPUB',     url: 'https://raw.githubusercontent.com/newlocalmedia/wp-security-style-guide/main/WP-Security-Style-Guide.epub' },
+      { label: 'Markdown', url: 'https://raw.githubusercontent.com/newlocalmedia/wp-security-style-guide/main/WP-Security-Style-Guide.md' }
     ],
     downloadCta: '📒 Get the Style Guide'
   },
@@ -404,7 +410,7 @@ export const PROJECT_META = {
     omitRelatedNarrative: true,
     relatedProjects: [
       {
-        fullName: 'dknauss/ai-assisted-docs',
+        fullName: 'newlocalmedia/ai-assisted-docs',
         label: 'AI-Assisted Documentation',
         description: 'Methodology and process documentation for AI-assisted technical writing and review — a practical exploration.'
       }
@@ -463,7 +469,7 @@ export const PROJECT_META = {
     ],
     relatedProjects: [
       {
-        fullName: 'dknauss/Borges',
+        fullName: 'newlocalmedia/Borges',
         label: 'Borges Bibliography Builder',
         description: 'WordPress block plugin that transforms DOI, BibTeX, and supported formatted citations into semantically rich, reference-manager friendly bibliographies — a natural companion for structured content authorship.'
       }
@@ -507,10 +513,11 @@ export const PROJECT_META = {
     focus: 'Write-Only ActivityPub Bots',
     subfocus: 'A minimal PHP framework for bots that post to the fediverse without adding a database, containers, or runtime dependency sprawl.'
   },
-  'dknauss/wordpress-2fa-ecosystem': {
+  'newlocalmedia/wordpress-2fa-ecosystem': {
+    legacyOwners: ['dknauss'],
     displayTitle: 'WordPress 2FA Ecosystem',
     schemaType: 'SoftwareSourceCode',
-    license: { label: 'GPL-2.0', url: 'https://github.com/dknauss/wordpress-2fa-ecosystem/blob/main/LICENSE' },
+    license: { label: 'GPL-2.0', url: 'https://github.com/newlocalmedia/wordpress-2fa-ecosystem/blob/main/LICENSE' },
     seoDescription: 'Developer reference for how major WordPress 2FA plugins store secrets, detect configured users, and validate codes for safe integrations.',
     summary: 'This is a developer reference exploring how major WordPress 2FA plugins store secrets, detect users, and validate codes. It includes Sudo bridge examples for WP 2FA, Wordfence, and AIOS.',
     summaryHtml: 'This is a developer reference exploring how major WordPress 2FA plugins store secrets, detect users, and validate codes. It includes <a href="https://newlocalmedia.github.io/projects/dknauss/wp-sudo/">Sudo</a> bridge examples for WP 2FA, Wordfence, and AIOS.',
@@ -546,7 +553,7 @@ export const PROJECT_META = {
     whyHeading: 'Build an Architect\u2019s Notebook in WordPress',
     relatedProjects: [
       {
-        fullName: 'dknauss/Borges',
+        fullName: 'newlocalmedia/Borges',
         label: 'Borges Bibliography Builder',
         description: 'WordPress block plugin for structured DOI, BibTeX, and citation input — static, semantic bibliographies for the block editor.'
       }
@@ -566,17 +573,18 @@ export const PROJECT_META = {
     focus: 'An Architect’s Notebook as a WordPress Theme',
     subfocus: 'A full-site editing theme with parchment textures, blueprint framing, strong typography, and portfolio-ready patterns.'
   },
-  'dknauss/Borges': {
+  'newlocalmedia/Borges': {
+    legacyOwners: ['dknauss'],
     displayTitle: 'Borges Bibliography Builder',
     slug: 'borges-bibliography-builder',
     legacySlugs: ['bibliography-builder', 'wp-bibliography-block'],
     schemaType: 'SoftwareSourceCode',
     homepage: 'https://wordpress.org/plugins/borges-bibliography-builder/',
     homepageLabel: 'WordPress.org',
-    release: { tag: 'v1.5.1', url: 'https://github.com/dknauss/Borges/releases/tag/v1.5.1' },
+    release: { tag: 'v1.5.1', url: 'https://github.com/newlocalmedia/Borges/releases/tag/v1.5.1' },
     tests: 'Playwright smoke, PHP/WP runtime matrix',
-    license: { label: 'GPL-2.0', url: 'https://github.com/dknauss/Borges/blob/main/LICENSE' },
-    playground: 'https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/dknauss/Borges/main/playground/blueprint.json',
+    license: { label: 'GPL-2.0', url: 'https://github.com/newlocalmedia/Borges/blob/main/LICENSE' },
+    playground: 'https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/newlocalmedia/Borges/main/playground/blueprint.json',
     detailLinksLabel: 'WordPress.org',
     extraLinks: [
       { label: 'WordPress.org', heroLabel: '🔌 WordPress.org', heroAfterRelease: true, url: 'https://wordpress.org/plugins/borges-bibliography-builder/' }
@@ -598,11 +606,11 @@ export const PROJECT_META = {
       height: 500
     },
     screenshots: [
-      { url: 'https://raw.githubusercontent.com/dknauss/Borges/main/.wordpress-org/screenshot-1.png', alt: 'Borges Bibliography Builder shown in the WordPress block inserter.', caption: 'Discover Borges Bibliography Builder in the inserter.' },
-      { url: 'https://raw.githubusercontent.com/dknauss/Borges/main/.wordpress-org/screenshot-2.png', alt: 'Borges Bibliography Builder import form with DOI, BibTeX, and citation text input.', caption: 'Paste DOI, BibTeX, or supported citation text into the import form.' },
-      { url: 'https://raw.githubusercontent.com/dknauss/Borges/main/.wordpress-org/screenshot-3.png', alt: 'Borges Bibliography Builder manual entry interface with publication type and structured fields.', caption: 'Use Manual Entry to build a citation with publication type and structured fields.' },
-      { url: 'https://raw.githubusercontent.com/dknauss/Borges/main/.wordpress-org/screenshot-4.png', alt: 'Borges Bibliography Builder settings sidebar with citation style, metadata output, and export actions.', caption: 'Configure citation style, metadata output, and export actions in the block settings sidebar.' },
-      { url: 'https://raw.githubusercontent.com/dknauss/Borges/main/.wordpress-org/screenshot-5.png', alt: 'Rendered Borges Bibliography Builder output on the front end with linked URLs and semantic markup.', caption: 'View the rendered bibliography on the site front end with linked URLs and semantic output.' }
+      { url: 'https://raw.githubusercontent.com/newlocalmedia/Borges/main/.wordpress-org/screenshot-1.png', alt: 'Borges Bibliography Builder shown in the WordPress block inserter.', caption: 'Discover Borges Bibliography Builder in the inserter.' },
+      { url: 'https://raw.githubusercontent.com/newlocalmedia/Borges/main/.wordpress-org/screenshot-2.png', alt: 'Borges Bibliography Builder import form with DOI, BibTeX, and citation text input.', caption: 'Paste DOI, BibTeX, or supported citation text into the import form.' },
+      { url: 'https://raw.githubusercontent.com/newlocalmedia/Borges/main/.wordpress-org/screenshot-3.png', alt: 'Borges Bibliography Builder manual entry interface with publication type and structured fields.', caption: 'Use Manual Entry to build a citation with publication type and structured fields.' },
+      { url: 'https://raw.githubusercontent.com/newlocalmedia/Borges/main/.wordpress-org/screenshot-4.png', alt: 'Borges Bibliography Builder settings sidebar with citation style, metadata output, and export actions.', caption: 'Configure citation style, metadata output, and export actions in the block settings sidebar.' },
+      { url: 'https://raw.githubusercontent.com/newlocalmedia/Borges/main/.wordpress-org/screenshot-5.png', alt: 'Rendered Borges Bibliography Builder output on the front end with linked URLs and semantic markup.', caption: 'View the rendered bibliography on the site front end with linked URLs and semantic output.' }
     ],
     relatedProjects: [
       {
@@ -614,14 +622,15 @@ export const PROJECT_META = {
     focus: 'Scholarly References in the Block Editor',
     subfocus: 'DOI lookups, BibTeX input, and citation text converted to static, semantically rich bibliographies with portable outputs for research and publishing workflows.'
   },
-  'dknauss/Maestro': {
+  'newlocalmedia/Maestro': {
+    legacyOwners: ['dknauss'],
     displayTitle: 'Admin Menu Maestro',
     slug: 'admin-menu-maestro',
     schemaType: 'SoftwareSourceCode',
-    release: { tag: 'v1.5.3', url: 'https://github.com/dknauss/Maestro/releases/tag/v1.5.3' },
+    release: { tag: 'v1.5.3', url: 'https://github.com/newlocalmedia/Maestro/releases/tag/v1.5.3' },
     tests: 'PHP unit/integration, JavaScript unit, Playwright E2E, PHPStan, PHPCS, and Plugin Check',
-    license: { label: 'GPL-2.0-or-later', url: 'https://github.com/dknauss/Maestro/blob/main/LICENSE' },
-    playground: 'https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/dknauss/Maestro/main/playground/blueprint-stable.json',
+    license: { label: 'GPL-2.0-or-later', url: 'https://github.com/newlocalmedia/Maestro/blob/main/LICENSE' },
+    playground: 'https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/newlocalmedia/Maestro/main/playground/blueprint-stable.json',
     extraLinks: [
       { label: 'WordPress.org', heroLabel: '🔌 WordPress.org', heroAfterRelease: true, url: 'https://wordpress.org/plugins/maestro-menu-editor/' }
     ],
@@ -642,29 +651,29 @@ export const PROJECT_META = {
       height: 500
     },
     screenshots: [
-      { url: 'https://raw.githubusercontent.com/dknauss/Maestro/v1.5.3/.wordpress-org/screenshot-1.png', alt: 'Admin Menu Maestro inline editor with a menu item selected and the wp-admin-native toolbar and controls panel open.', caption: 'Select any menu item to rename it, change its icon or visibility, reset it, or enter a new position.' },
-      { url: 'https://raw.githubusercontent.com/dknauss/Maestro/v1.5.3/.wordpress-org/screenshot-2.png', alt: 'Admin Menu Maestro searchable icon picker with Dashicons and Bootstrap Icons tabs.', caption: 'Search Dashicons and bundled Bootstrap Icons to change a top-level menu icon.' },
-      { url: 'https://raw.githubusercontent.com/dknauss/Maestro/v1.5.3/.wordpress-org/screenshot-3.png', alt: 'Admin Menu Maestro visibility picker with controls for roles, named people, and a parent item’s sub-items.', caption: 'Hide items or sub-items from selected roles or named people; visibility remains cosmetic.' },
-      { url: 'https://raw.githubusercontent.com/dknauss/Maestro/v1.5.3/.wordpress-org/screenshot-4.png', alt: 'A renamed WordPress admin menu item in Admin Menu Maestro showing the transient Saved state.', caption: 'Changes autosave after a short pause and the confirmation clears once the save settles.' },
-      { url: 'https://raw.githubusercontent.com/dknauss/Maestro/v1.5.3/.wordpress-org/screenshot-5.png', alt: 'Admin Menu Maestro reordering a top-level menu group by dragging with a live sortable helper.', caption: 'Drag top-level groups or submenu items to reorder them in place.' },
-      { url: 'https://raw.githubusercontent.com/dknauss/Maestro/v1.5.3/.wordpress-org/screenshot-6.png', alt: 'Admin Menu Maestro moving a submenu item with the keyboard-accessible up and down controls.', caption: 'Use the move controls or Alt+Arrow keys for an accessible, operating-system-independent reorder path.' }
+      { url: 'https://raw.githubusercontent.com/newlocalmedia/Maestro/v1.5.3/.wordpress-org/screenshot-1.png', alt: 'Admin Menu Maestro inline editor with a menu item selected and the wp-admin-native toolbar and controls panel open.', caption: 'Select any menu item to rename it, change its icon or visibility, reset it, or enter a new position.' },
+      { url: 'https://raw.githubusercontent.com/newlocalmedia/Maestro/v1.5.3/.wordpress-org/screenshot-2.png', alt: 'Admin Menu Maestro searchable icon picker with Dashicons and Bootstrap Icons tabs.', caption: 'Search Dashicons and bundled Bootstrap Icons to change a top-level menu icon.' },
+      { url: 'https://raw.githubusercontent.com/newlocalmedia/Maestro/v1.5.3/.wordpress-org/screenshot-3.png', alt: 'Admin Menu Maestro visibility picker with controls for roles, named people, and a parent item’s sub-items.', caption: 'Hide items or sub-items from selected roles or named people; visibility remains cosmetic.' },
+      { url: 'https://raw.githubusercontent.com/newlocalmedia/Maestro/v1.5.3/.wordpress-org/screenshot-4.png', alt: 'A renamed WordPress admin menu item in Admin Menu Maestro showing the transient Saved state.', caption: 'Changes autosave after a short pause and the confirmation clears once the save settles.' },
+      { url: 'https://raw.githubusercontent.com/newlocalmedia/Maestro/v1.5.3/.wordpress-org/screenshot-5.png', alt: 'Admin Menu Maestro reordering a top-level menu group by dragging with a live sortable helper.', caption: 'Drag top-level groups or submenu items to reorder them in place.' },
+      { url: 'https://raw.githubusercontent.com/newlocalmedia/Maestro/v1.5.3/.wordpress-org/screenshot-6.png', alt: 'Admin Menu Maestro moving a submenu item with the keyboard-accessible up and down controls.', caption: 'Use the move controls or Alt+Arrow keys for an accessible, operating-system-independent reorder path.' }
     ],
     focus: 'A Live Editor for the WordPress Admin Menu',
     subfocus: 'Version 1.5.3: rename, reorder, restyle, and hide admin-menu items or sub-items in place — by role or named person, with an install-free Playground demo.',
     relatedProjects: [
       {
-        fullName: 'dknauss/Borges',
+        fullName: 'newlocalmedia/Borges',
         label: 'Borges Bibliography Builder',
         description: 'Another WordPress plugin with strong editorial UX and a hosted Playground demo, but aimed at structured citations instead of admin menus.'
       }
     ],
     docs: [
-      { label: 'README', description: 'Repository overview, feature summary, install steps, Playground demo, and development workflow.', url: 'https://github.com/dknauss/Maestro/blob/main/README.md' },
-      { label: 'WordPress Readme', description: 'Plugin-directory style readme with usage notes, architecture summary, known limits, and changelog.', url: 'https://github.com/dknauss/Maestro/blob/main/readme.txt' },
-      { label: 'User Guide', description: 'Longer walkthrough of edit mode, keyboard reordering, icons, visibility, autosave, and reset behaviour.', url: 'https://github.com/dknauss/Maestro/blob/main/docs/user-guide.md' },
-      { label: 'SPEC', description: 'Durable specification for the plugin behavior, editor model, and data design.', url: 'https://github.com/dknauss/Maestro/blob/main/SPEC.md' },
-      { label: 'Testing', description: 'How to run the unit, integration, Playground, and Playwright test layers.', url: 'https://github.com/dknauss/Maestro/blob/main/TESTING.md' },
-      { label: 'Performance', description: 'Measured configuration-size and page-load costs, including the zero-query front-end design.', url: 'https://github.com/dknauss/Maestro/blob/main/docs/performance/config-size-and-page-load.md' }
+      { label: 'README', description: 'Repository overview, feature summary, install steps, Playground demo, and development workflow.', url: 'https://github.com/newlocalmedia/Maestro/blob/main/README.md' },
+      { label: 'WordPress Readme', description: 'Plugin-directory style readme with usage notes, architecture summary, known limits, and changelog.', url: 'https://github.com/newlocalmedia/Maestro/blob/main/readme.txt' },
+      { label: 'User Guide', description: 'Longer walkthrough of edit mode, keyboard reordering, icons, visibility, autosave, and reset behaviour.', url: 'https://github.com/newlocalmedia/Maestro/blob/main/docs/user-guide.md' },
+      { label: 'SPEC', description: 'Durable specification for the plugin behavior, editor model, and data design.', url: 'https://github.com/newlocalmedia/Maestro/blob/main/SPEC.md' },
+      { label: 'Testing', description: 'How to run the unit, integration, Playground, and Playwright test layers.', url: 'https://github.com/newlocalmedia/Maestro/blob/main/TESTING.md' },
+      { label: 'Performance', description: 'Measured configuration-size and page-load costs, including the zero-query front-end design.', url: 'https://github.com/newlocalmedia/Maestro/blob/main/docs/performance/config-size-and-page-load.md' }
     ]
   },
   'dknauss/Dirtbag': {

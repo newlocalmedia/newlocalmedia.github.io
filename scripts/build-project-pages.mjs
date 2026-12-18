@@ -30,18 +30,18 @@ const defaultOgImageUrl = `${SITE_URL}/assets/og-image.png`;
 const iconUrl = `${SITE_URL}/assets/icon-512.png`;
 const REPO_ICON_SVGS = {
   'dknauss/Sudo': '<svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-2.8 8.3-7 10-4.2-1.7-7-5.5-7-10V6z"/><path d="M9.5 12l1.7 1.7L15.5 9.5"/></svg>',
-  'dknauss/ai-assisted-docs': '<svg viewBox="0 0 24 24"><path d="M7 4h7l5 5v11H7z"/><path d="M14 4v5h5"/><path d="M10 13h6"/><path d="M10 17h4"/></svg>',
-  'dknauss/wordpress-runbook-template': '<svg viewBox="0 0 24 24"><path d="M6 5.5A2.5 2.5 0 0 1 8.5 3H19v16H8.5A2.5 2.5 0 0 0 6 21z"/><path d="M6 5.5V21"/><path d="M10 8h5"/><path d="M10 11h4"/><path d="M13.5 15.5l3-3"/><path d="M15 14l1.5 1.5"/><path d="M12.5 16.5l-1 2 2-1"/></svg>',
-  'dknauss/wp-security-hardening-guide': '<svg viewBox="0 0 24 24"><rect x="6" y="11" width="12" height="9" rx="2"/><path d="M9 11V8a3 3 0 1 1 6 0v3"/><path d="M12 15h.01"/></svg>',
-  'dknauss/wp-security-benchmark': '<svg viewBox="0 0 24 24"><path d="M5 19h14"/><path d="M8 16v-4"/><path d="M12 16V9"/><path d="M16 16v-6"/></svg>',
-  'dknauss/wp-security-style-guide': '<svg viewBox="0 0 24 24"><path d="M4 20h16"/><path d="M7 16l6-6 3 3-6 6H7z"/><path d="M14 9l2-2 3 3-2 2"/></svg>',
+  'newlocalmedia/ai-assisted-docs': '<svg viewBox="0 0 24 24"><path d="M7 4h7l5 5v11H7z"/><path d="M14 4v5h5"/><path d="M10 13h6"/><path d="M10 17h4"/></svg>',
+  'newlocalmedia/wordpress-runbook-template': '<svg viewBox="0 0 24 24"><path d="M6 5.5A2.5 2.5 0 0 1 8.5 3H19v16H8.5A2.5 2.5 0 0 0 6 21z"/><path d="M6 5.5V21"/><path d="M10 8h5"/><path d="M10 11h4"/><path d="M13.5 15.5l3-3"/><path d="M15 14l1.5 1.5"/><path d="M12.5 16.5l-1 2 2-1"/></svg>',
+  'newlocalmedia/wp-security-hardening-guide': '<svg viewBox="0 0 24 24"><rect x="6" y="11" width="12" height="9" rx="2"/><path d="M9 11V8a3 3 0 1 1 6 0v3"/><path d="M12 15h.01"/></svg>',
+  'newlocalmedia/wp-security-benchmark': '<svg viewBox="0 0 24 24"><path d="M5 19h14"/><path d="M8 16v-4"/><path d="M12 16V9"/><path d="M16 16v-6"/></svg>',
+  'newlocalmedia/wp-security-style-guide': '<svg viewBox="0 0 24 24"><path d="M4 20h16"/><path d="M7 16l6-6 3 3-6 6H7z"/><path d="M14 9l2-2 3 3-2 2"/></svg>',
   'newlocalmedia/capm-for-agencies': '<svg viewBox="0 0 24 24"><path d="M4 19h16"/><path d="M6 15l4-4 3 2 5-6"/><path d="M18 7h-3"/><path d="M18 7v3"/></svg>',
   'dknauss/author-identity': '<svg viewBox="0 0 24 24"><path d="M5 5h14v14H5z"/><path d="M12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/><path d="M8 17c1-1.5 2.3-2.2 4-2.2s3 .7 4 2.2"/></svg>',
   'dknauss/fedibots': '<svg viewBox="0 0 24 24"><rect x="7" y="8" width="10" height="9" rx="2"/><path d="M10 8V6"/><path d="M14 8V6"/><path d="M10 12h.01"/><path d="M14 12h.01"/><path d="M5 11H3"/><path d="M21 11h-2"/></svg>',
-  'dknauss/wordpress-2fa-ecosystem': '<svg viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="10" rx="2"/><path d="M8 12h.01"/><path d="M11 12h.01"/><path d="M14 12h.01"/><path d="M17 12h.01"/><path d="M9 17v2"/><path d="M15 17v2"/></svg>',
+  'newlocalmedia/wordpress-2fa-ecosystem': '<svg viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="10" rx="2"/><path d="M8 12h.01"/><path d="M11 12h.01"/><path d="M14 12h.01"/><path d="M17 12h.01"/><path d="M9 17v2"/><path d="M15 17v2"/></svg>',
   'dknauss/the-drafting-table': '<svg viewBox="0 0 24 24"><path d="M4 20h16"/><path d="M7 16l8-8 2 2-8 8H7z"/><path d="M14 7l2 2"/></svg>',
-  'dknauss/Borges': '<svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M8 9h8"/><path d="M8 12h8"/><path d="M8 15h5"/><path d="M4 4v16"/><path d="M7 4v16"/></svg>',
-  'dknauss/Maestro': '<svg viewBox="0 0 24 24"><path d="M5 7h8"/><path d="M5 12h8"/><path d="M5 17h12"/><path d="M14 6l4 4"/><path d="M13 11l5-5"/><path d="M17.5 4.5l2 2"/></svg>'
+  'newlocalmedia/Borges': '<svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z"/><path d="M8 9h8"/><path d="M8 12h8"/><path d="M8 15h5"/><path d="M4 4v16"/><path d="M7 4v16"/></svg>',
+  'newlocalmedia/Maestro': '<svg viewBox="0 0 24 24"><path d="M5 7h8"/><path d="M5 12h8"/><path d="M5 17h12"/><path d="M14 6l4 4"/><path d="M13 11l5-5"/><path d="M17.5 4.5l2 2"/></svg>'
 };
 const DEFAULT_REPO_ICON_SVG = '<svg viewBox="0 0 24 24"><path d="M12 5v14"/><path d="M5 12h14"/></svg>';
 const UI_ICON_SVGS = {
@@ -57,10 +57,20 @@ function ownerPath(owner) {
 }
 
 function legacyProjectPaths(fullName) {
-  const [owner] = fullName.split('/');
-  return (PROJECT_META[fullName]?.legacySlugs || []).map(
-    (slug) => `/projects/${encodeURIComponent(owner)}/${encodeURIComponent(slug)}/`
-  );
+  const [owner, name] = fullName.split('/');
+  const meta = PROJECT_META[fullName] || {};
+  // legacyOwners: accounts the repo moved from, so their old project URLs keep working.
+  const owners = [owner, ...(meta.legacyOwners || [])];
+  const slugs = [meta.slug || name, ...(meta.legacySlugs || [])];
+  const current = projectPath(fullName);
+  const paths = new Set();
+  for (const legacyOwner of owners) {
+    for (const slug of slugs) {
+      const path = `/projects/${encodeURIComponent(legacyOwner)}/${encodeURIComponent(slug)}/`;
+      if (path !== current) paths.add(path);
+    }
+  }
+  return [...paths];
 }
 
 function pictureMarkup(url, alt, { loading = 'lazy' } = {}) {
@@ -903,6 +913,7 @@ ${JSON.stringify(graph, null, 2)}
     .detail-list { display: grid; grid-template-columns: minmax(120px, 160px) 1fr; gap: 0 12px; margin: 16px 0 0; }
     .detail-list dt, .detail-list dd { margin: 0; padding: 10px 0; border-bottom: 1px solid rgba(7, 16, 24, 0.55); }
     .detail-list dt { font-weight: 700; }
+    .detail-list dd { min-width: 0; overflow-wrap: anywhere; }
     .detail-list dt.detail-highlight { color: var(--secondary); }
     .detail-list a, .section a, .breadcrumbs a, footer a { color: var(--accent); }
     .section a, footer a { text-decoration: underline; }
