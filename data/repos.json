@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:26:03.174Z",
+  "generated_at": "2026-12-20T21:39:36.834Z",
   "accounts": [
     {
       "user": "newlocalmedia",
@@ -32,7 +32,7 @@
           "homepage": "https://github.com/newlocalmedia/ai-assisted-docs",
           "stargazers_count": 3,
           "language": "Shell",
-          "updated_at": "2026-12-07T17:49:19Z",
+          "updated_at": "2026-12-20T17:52:18Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -68,7 +68,7 @@
           "homepage": "https://github.com/newlocalmedia/wordpress-runbook-template",
           "stargazers_count": 4,
           "language": null,
-          "updated_at": "2026-12-07T19:24:01Z",
+          "updated_at": "2026-12-20T17:51:13Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -86,7 +86,7 @@
           "homepage": "https://github.com/newlocalmedia/wp-security-benchmark",
           "stargazers_count": 3,
           "language": null,
-          "updated_at": "2026-12-07T19:23:40Z",
+          "updated_at": "2026-12-20T17:51:01Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -104,7 +104,7 @@
           "homepage": "https://github.com/newlocalmedia/wp-security-hardening-guide",
           "stargazers_count": 3,
           "language": null,
-          "updated_at": "2026-12-07T19:23:17Z",
+          "updated_at": "2026-12-20T17:51:07Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -122,7 +122,7 @@
           "homepage": "https://github.com/newlocalmedia/wp-security-style-guide",
           "stargazers_count": 1,
           "language": null,
-          "updated_at": "2026-12-07T19:22:55Z",
+          "updated_at": "2026-12-20T17:51:19Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -302,7 +302,7 @@
           "homepage": "https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/newlocalmedia/Borges/main/playground/blueprint.json",
           "stargazers_count": 3,
           "language": "JavaScript",
-          "updated_at": "2026-12-18T17:38:34Z",
+          "updated_at": "2026-12-20T18:07:31Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -341,7 +341,7 @@
         "homepage": "https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/newlocalmedia/Borges/main/playground/blueprint.json",
         "stargazers_count": 3,
         "language": "JavaScript",
-        "updated_at": "2026-12-18T17:38:34Z",
+        "updated_at": "2026-12-20T18:07:31Z",
         "fork": false,
         "archived": false,
         "owner": {

@@ -2,19 +2,19 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://newlocalmedia.github.io/</loc>
-    <lastmod>2026-12-20T12:26:03.174Z</lastmod>
+    <lastmod>2026-12-20T21:39:36.834Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newlocalmedia.github.io/projects/</loc>
-    <lastmod>2026-12-18T17:38:34Z</lastmod>
+    <lastmod>2026-12-20T18:07:31Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://newlocalmedia.github.io/projects/newlocalmedia/</loc>
-    <lastmod>2026-12-18T17:38:34Z</lastmod>
+    <lastmod>2026-12-20T18:07:31Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -32,31 +32,31 @@
   </url>
   <url>
     <loc>https://newlocalmedia.github.io/projects/newlocalmedia/ai-assisted-docs/</loc>
-    <lastmod>2026-12-07T17:49:19Z</lastmod>
+    <lastmod>2026-12-20T17:52:18Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://newlocalmedia.github.io/projects/newlocalmedia/wordpress-runbook-template/</loc>
-    <lastmod>2026-12-07T19:24:01Z</lastmod>
+    <lastmod>2026-12-20T17:51:13Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://newlocalmedia.github.io/projects/newlocalmedia/wp-security-hardening-guide/</loc>
-    <lastmod>2026-12-07T19:23:17Z</lastmod>
+    <lastmod>2026-12-20T17:51:07Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://newlocalmedia.github.io/projects/newlocalmedia/wp-security-benchmark/</loc>
-    <lastmod>2026-12-07T19:23:40Z</lastmod>
+    <lastmod>2026-12-20T17:51:01Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://newlocalmedia.github.io/projects/newlocalmedia/wp-security-style-guide/</loc>
-    <lastmod>2026-12-07T19:22:55Z</lastmod>
+    <lastmod>2026-12-20T17:51:19Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -104,7 +104,7 @@
   </url>
   <url>
     <loc>https://newlocalmedia.github.io/projects/newlocalmedia/borges-bibliography-builder/</loc>
-    <lastmod>2026-12-18T17:38:34Z</lastmod>
+    <lastmod>2026-12-20T18:07:31Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
