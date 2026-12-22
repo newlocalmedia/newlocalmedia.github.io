@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T15:31:49.018Z",
+  "generated_at": "2026-12-22T00:40:50.847Z",
   "accounts": [
     {
       "user": "newlocalmedia",
@@ -284,7 +284,7 @@
           "homepage": "https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/newlocalmedia/Maestro/main/playground/blueprint-stable.json",
           "stargazers_count": 3,
           "language": "PHP",
-          "updated_at": "2026-12-18T17:14:07Z",
+          "updated_at": "2026-12-21T21:05:53Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -333,15 +333,15 @@
       "total_repos": 18,
       "total_stars": 30,
       "latest_repo": {
-        "id": 1203393463,
-        "name": "Borges",
-        "full_name": "newlocalmedia/Borges",
-        "html_url": "https://github.com/newlocalmedia/Borges",
-        "description": "WordPress bibliography block: DOI/BibTeX to static, reference-manager friendly bibliographies.",
-        "homepage": "https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/newlocalmedia/Borges/main/playground/blueprint.json",
+        "id": 1264131469,
+        "name": "Maestro",
+        "full_name": "newlocalmedia/Maestro",
+        "html_url": "https://github.com/newlocalmedia/Maestro",
+        "description": "Orchestrate your WordPress admin menus by editing them in place. Rename, reorder, swap icons, and hide items per role, right on the menu.",
+        "homepage": "https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/newlocalmedia/Maestro/main/playground/blueprint-stable.json",
         "stargazers_count": 3,
-        "language": "JavaScript",
-        "updated_at": "2026-12-20T18:07:31Z",
+        "language": "PHP",
+        "updated_at": "2026-12-21T21:05:53Z",
         "fork": false,
         "archived": false,
         "owner": {
@@ -472,7 +472,7 @@
           "homepage": null,
           "stargazers_count": 0,
           "language": "PHP",
-          "updated_at": "2026-12-07T19:21:26Z",
+          "updated_at": "2026-12-21T17:09:34Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -503,15 +503,15 @@
       "total_repos": 8,
       "total_stars": 48,
       "latest_repo": {
-        "id": 1175597908,
-        "name": "author-identity",
-        "full_name": "dknauss/author-identity",
-        "html_url": "https://github.com/dknauss/author-identity",
-        "description": "Structured author identity that travels with the work — across feeds, search, the fediverse, and AI — from one source of truth in WordPress.",
-        "homepage": "https://dan.knauss.ca",
+        "id": 1165510944,
+        "name": "the-drafting-table",
+        "full_name": "dknauss/the-drafting-table",
+        "html_url": "https://github.com/dknauss/the-drafting-table",
+        "description": "A Frank Lloyd Wright-era architect's notebook FSE block theme for WordPress — aged parchment, dot-grid overlays, blueprint borders, and refined architectural typography.",
+        "homepage": null,
         "stargazers_count": 0,
         "language": "PHP",
-        "updated_at": "2026-12-18T15:09:26Z",
+        "updated_at": "2026-12-21T17:09:34Z",
         "fork": false,
         "archived": false,
         "owner": {
