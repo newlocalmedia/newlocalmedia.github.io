@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T00:40:50.847Z",
+  "generated_at": "2026-12-22T14:09:06.320Z",
   "accounts": [
     {
       "user": "newlocalmedia",
@@ -212,7 +212,7 @@
           "homepage": "https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/dknauss/Require-Email-2FA/main/playground/demo-blueprint.json",
           "stargazers_count": 3,
           "language": "PHP",
-          "updated_at": "2026-12-18T15:00:20Z",
+          "updated_at": "2026-12-22T12:23:29Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -333,15 +333,15 @@
       "total_repos": 18,
       "total_stars": 30,
       "latest_repo": {
-        "id": 1264131469,
-        "name": "Maestro",
-        "full_name": "newlocalmedia/Maestro",
-        "html_url": "https://github.com/newlocalmedia/Maestro",
-        "description": "Orchestrate your WordPress admin menus by editing them in place. Rename, reorder, swap icons, and hide items per role, right on the menu.",
-        "homepage": "https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/newlocalmedia/Maestro/main/playground/blueprint-stable.json",
+        "id": 1284532495,
+        "name": "Require-Email-2FA",
+        "full_name": "newlocalmedia/Require-Email-2FA",
+        "html_url": "https://github.com/newlocalmedia/Require-Email-2FA",
+        "description": "Make two-factor mandatory for all WordPress users (emailed-code floor, per-role exclusions) and lock the XML-RPC/REST API-login path to an allowlist. Optional must-use mode.",
+        "homepage": "https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/dknauss/Require-Email-2FA/main/playground/demo-blueprint.json",
         "stargazers_count": 3,
         "language": "PHP",
-        "updated_at": "2026-12-21T21:05:53Z",
+        "updated_at": "2026-12-22T12:23:29Z",
         "fork": false,
         "archived": false,
         "owner": {
@@ -364,7 +364,7 @@
           "homepage": "https://dknauss.github.io/cmt-gene-table/",
           "stargazers_count": 1,
           "language": "Python",
-          "updated_at": "2026-12-17T04:17:27Z",
+          "updated_at": "2026-12-22T01:39:31Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -503,15 +503,15 @@
       "total_repos": 8,
       "total_stars": 48,
       "latest_repo": {
-        "id": 1165510944,
-        "name": "the-drafting-table",
-        "full_name": "dknauss/the-drafting-table",
-        "html_url": "https://github.com/dknauss/the-drafting-table",
-        "description": "A Frank Lloyd Wright-era architect's notebook FSE block theme for WordPress — aged parchment, dot-grid overlays, blueprint borders, and refined architectural typography.",
-        "homepage": null,
-        "stargazers_count": 0,
-        "language": "PHP",
-        "updated_at": "2026-12-21T17:09:34Z",
+        "id": 1417756787,
+        "name": "cmt-gene-table",
+        "full_name": "dknauss/cmt-gene-table",
+        "html_url": "https://github.com/dknauss/cmt-gene-table",
+        "description": "Open table of genes linked to Charcot-Marie-Tooth disease and related inherited neuropathies, built from ClinGen and Mondo. Download as Excel, CSV or JSON; cite by DOI.",
+        "homepage": "https://dknauss.github.io/cmt-gene-table/",
+        "stargazers_count": 1,
+        "language": "Python",
+        "updated_at": "2026-12-22T01:39:31Z",
         "fork": false,
         "archived": false,
         "owner": {
