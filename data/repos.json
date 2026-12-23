@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T23:11:42.125Z",
+  "generated_at": "2026-12-23T06:06:05.511Z",
   "accounts": [
     {
       "user": "newlocalmedia",
@@ -302,7 +302,7 @@
           "homepage": "https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/newlocalmedia/Borges/main/playground/blueprint.json",
           "stargazers_count": 3,
           "language": "JavaScript",
-          "updated_at": "2026-12-20T18:07:31Z",
+          "updated_at": "2026-12-23T02:17:19Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -333,15 +333,15 @@
       "total_repos": 18,
       "total_stars": 30,
       "latest_repo": {
-        "id": 1264131469,
-        "name": "Maestro",
-        "full_name": "newlocalmedia/Maestro",
-        "html_url": "https://github.com/newlocalmedia/Maestro",
-        "description": "Orchestrate your WordPress admin menus by editing them in place. Rename, reorder, swap icons, and hide items per role, right on the menu.",
-        "homepage": "https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/newlocalmedia/Maestro/main/playground/blueprint-stable.json",
+        "id": 1203393463,
+        "name": "Borges",
+        "full_name": "newlocalmedia/Borges",
+        "html_url": "https://github.com/newlocalmedia/Borges",
+        "description": "WordPress bibliography block: DOI/BibTeX to static, reference-manager friendly bibliographies.",
+        "homepage": "https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/newlocalmedia/Borges/main/playground/blueprint.json",
         "stargazers_count": 3,
-        "language": "PHP",
-        "updated_at": "2026-12-22T15:27:23Z",
+        "language": "JavaScript",
+        "updated_at": "2026-12-23T02:17:19Z",
         "fork": false,
         "archived": false,
         "owner": {
