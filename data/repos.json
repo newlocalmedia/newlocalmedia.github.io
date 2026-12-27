@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T21:55:11.654Z",
+  "generated_at": "2026-12-27T05:51:34.254Z",
   "accounts": [
     {
       "user": "newlocalmedia",
@@ -14,7 +14,7 @@
           "homepage": "https://newlocalmedia.github.io/projects/dknauss/Keel/",
           "stargazers_count": 4,
           "language": "PHP",
-          "updated_at": "2026-12-24T01:59:43Z",
+          "updated_at": "2026-12-27T01:33:37Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -158,7 +158,7 @@
           "homepage": null,
           "stargazers_count": 0,
           "language": "JavaScript",
-          "updated_at": "2026-12-24T02:40:01Z",
+          "updated_at": "2026-12-27T03:12:23Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -248,7 +248,7 @@
           "homepage": null,
           "stargazers_count": 1,
           "language": "PHP",
-          "updated_at": "2026-12-24T05:42:44Z",
+          "updated_at": "2026-12-27T04:26:12Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -341,7 +341,7 @@
         "homepage": null,
         "stargazers_count": 1,
         "language": "PHP",
-        "updated_at": "2026-12-24T05:42:44Z",
+        "updated_at": "2026-12-27T04:26:12Z",
         "fork": false,
         "archived": false,
         "owner": {
@@ -472,7 +472,7 @@
           "homepage": "https://dan.knauss.ca",
           "stargazers_count": 0,
           "language": "PHP",
-          "updated_at": "2026-12-23T14:46:48Z",
+          "updated_at": "2026-12-27T01:28:45Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -521,15 +521,15 @@
       "total_repos": 9,
       "total_stars": 48,
       "latest_repo": {
-        "id": 1507621514,
-        "name": "ph-bibliography-sample",
-        "full_name": "dknauss/ph-bibliography-sample",
-        "html_url": "https://github.com/dknauss/ph-bibliography-sample",
-        "description": "Sample for a Programming Historian lesson: a bibliography page that reference managers can import (COinS and schema.org JSON-LD via a Pandoc Lua filter)",
-        "homepage": null,
+        "id": 1175597908,
+        "name": "author-identity",
+        "full_name": "dknauss/author-identity",
+        "html_url": "https://github.com/dknauss/author-identity",
+        "description": "Structured author identity that travels with the work — across feeds, search, the fediverse, and AI — from one source of truth in WordPress.",
+        "homepage": "https://dan.knauss.ca",
         "stargazers_count": 0,
-        "language": "Python",
-        "updated_at": "2026-12-24T04:47:28Z",
+        "language": "PHP",
+        "updated_at": "2026-12-27T01:28:45Z",
         "fork": false,
         "archived": false,
         "owner": {
