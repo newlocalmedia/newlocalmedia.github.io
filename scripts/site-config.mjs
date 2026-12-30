@@ -81,8 +81,8 @@ export const PROJECT_META = {
     displayTitle: 'Keel',
     pageTitle: 'Keel ⛵',
     schemaType: 'SoftwareSourceCode',
-    release: { tag: 'v0.8.0', url: 'https://github.com/newlocalmedia/Keel/releases/tag/v0.8.0' },
-    tests: 'PHP 7.4–8.5 CI; live WordPress 6.4–7.2-alpha single-site, multisite, and installer matrices',
+    release: { tag: 'v0.13.4', url: 'https://github.com/newlocalmedia/Keel/releases/tag/v0.13.4' },
+    tests: 'PHP 8.1–8.6 CI; live WordPress 6.4–7.2 single-site, multisite, and installer matrices',
     license: { label: 'GPL-2.0-or-later', url: 'https://github.com/newlocalmedia/Keel/blob/main/LICENSE' },
     homepage: 'https://wordpress.org/plugins/keel-defaults/',
     homepageLabel: 'WordPress.org',
@@ -101,13 +101,13 @@ export const PROJECT_META = {
     leadNotes: [
       { title: 'Finds the Patch Core Does Not Show', text: 'Site Health names and can deliberately install the patched tip of the site’s own WordPress release line without requiring a major-version jump.' },
       { title: 'Off Means Off', text: 'Disabling comments also stops <code>get_comments()</code> returning them and the comment feed answering — not just the presentation layer.' },
-      { title: 'Every Setting in One Place', text: 'All 42 settings sit under Settings &rarr; Site Defaults. Some depend on others, and configuration or network policy can lock them centrally — visibly.' },
+      { title: 'Every Setting in One Place', text: 'All 48 settings sit under Settings &rarr; Site Defaults. Some depend on others, and configuration or network policy can lock them centrally — visibly.' },
       { title: 'Reports Its Own Posture', text: 'Site Health lists every default and its effective state, reports security-update status, and flags when another plugin controls the same setting.' }
     ],
     whyHeading: 'Defaults That Explain Themselves',
-    narrative: 'Keel provides 42 configurable WordPress settings for security, updates, privacy, content, media, email, UX, and performance. Each one is visible under Settings → Site Defaults and reported through Site Health.',
+    narrative: 'Keel provides 48 configurable WordPress settings for security, updates, privacy, content, media, email, UX, and performance. Each one is visible under Settings → Site Defaults and reported through Site Health.',
     narrativeHtml: [
-      'Keel provides 42 configurable WordPress settings for security, updates, privacy, content, media, email, UX, and performance — each one visible under <strong>Settings → Site Defaults</strong>. Some depend on others; configuration or network policy can manage them centrally, and locked settings say so. Nothing is hidden and deactivation returns WordPress to its prior behaviour.',
+      'Keel provides 48 configurable WordPress settings for security, updates, privacy, content, media, email, UX, and performance — each one visible under <strong>Settings → Site Defaults</strong>. Some depend on others; configuration or network policy can manage them centrally, and locked settings say so. Nothing is hidden and deactivation returns WordPress to its prior behaviour.',
       '<strong>Keel closes a gap in WordPress core-update reporting.</strong> Keel asks WordPress.org whether the installed release is known to be vulnerable, names the patched tip on the site’s own release line, shows every offered release and marks the one core would choose. An authorized administrator can deliberately install the same-line patch through WordPress’s own upgrader with rollback enabled. The target and compatibility checks run again on the server, and nothing installs without a click.',
       'The consistency is the point. Closing the REST API also removes the discovery link that advertises it; disabling comments also stops the comment feed and direct <code>get_comments()</code> queries. Where a trade is deliberate, Keel documents it instead of making a broader claim than the code can support.',
       '<strong>Site Health reports the posture</strong> read-only: every default and its effective state, update operability, service failures, and traceable policy overlaps. If another plugin controls the same setting, Keel names the evidence it can establish and labels what it cannot attribute instead of guessing.',
@@ -120,8 +120,8 @@ export const PROJECT_META = {
       alt: 'Keel banner on a dark background: a white racing yacht with grey sails and a steel-blue fin keel, the KEEL wordmark, and the tagline “Keeps your site upright with balanced defaults.”'
     },
     focus: 'Keel for WordPress ⛵',
-    subfocus: 'Version 0.8.0: 42 configurable settings, Site Health reports that attribute autoload and cron pressure, multisite policy, and deliberate installation of same-line WordPress security patches.',
-    subfocusHtml: '<strong>Version 0.8.0:</strong> 42 configurable settings, Site Health reports that attribute autoload and cron pressure, multisite policy, and deliberate installation of same-line WordPress security patches.',
+    subfocus: 'Version 0.13.4: 48 configurable settings, comments off without breaking Notes or your store, Site Health reports that attribute autoload and cron pressure, multisite policy, and deliberate installation of same-line WordPress security patches.',
+    subfocusHtml: '<strong>Version 0.13.4:</strong> 48 configurable settings, comments off without breaking Notes or your store, Site Health reports that attribute autoload and cron pressure, multisite policy, and deliberate installation of same-line WordPress security patches.',
     screenshots: [
       { url: 'https://raw.githubusercontent.com/newlocalmedia/Keel/v0.8.0/.wordpress-org/screenshot-1.png', alt: 'Site Health reports WordPress 6.9.6 as insecure, names 6.9.10 as the fix on its own line, lists the three offered releases with the one WordPress would install, and offers to install 6.9.10.', caption: 'See whether the installed WordPress release is vulnerable, which same-line release fixes it, what core would choose, and whether Keel can install the patch.' },
       { url: 'https://raw.githubusercontent.com/newlocalmedia/Keel/v0.8.0/docs/review/autoload-attribution-2026-10-21.png', alt: 'Site Health table of the ten largest observed autoloaded options with byte sizes, probable owners and confidence, collected without option values.', caption: 'New in 0.8.0: find the largest autoloaded options, a probable owner and how confident that attribution is.' },
