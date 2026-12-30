@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:37:11.263Z",
+  "generated_at": "2026-12-30T19:37:18.825Z",
   "accounts": [
     {
       "user": "newlocalmedia",
@@ -14,7 +14,7 @@
           "homepage": "https://newlocalmedia.github.io/projects/dknauss/Keel/",
           "stargazers_count": 4,
           "language": "PHP",
-          "updated_at": "2026-12-29T05:40:13Z",
+          "updated_at": "2026-12-30T19:21:40Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -68,7 +68,7 @@
           "homepage": "https://github.com/newlocalmedia/wordpress-runbook-template",
           "stargazers_count": 4,
           "language": null,
-          "updated_at": "2026-12-20T17:51:13Z",
+          "updated_at": "2026-12-30T17:51:36Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -86,7 +86,7 @@
           "homepage": "https://github.com/newlocalmedia/wp-security-benchmark",
           "stargazers_count": 3,
           "language": null,
-          "updated_at": "2026-12-20T17:51:01Z",
+          "updated_at": "2026-12-30T18:37:15Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -104,7 +104,7 @@
           "homepage": "https://github.com/newlocalmedia/wp-security-hardening-guide",
           "stargazers_count": 3,
           "language": null,
-          "updated_at": "2026-12-20T17:51:07Z",
+          "updated_at": "2026-12-30T17:51:43Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -333,15 +333,15 @@
       "total_repos": 18,
       "total_stars": 30,
       "latest_repo": {
-        "id": 1284532495,
-        "name": "Require-Email-2FA",
-        "full_name": "newlocalmedia/Require-Email-2FA",
-        "html_url": "https://github.com/newlocalmedia/Require-Email-2FA",
-        "description": "Make two-factor mandatory for all WordPress users (emailed-code floor, per-role exclusions) and lock the XML-RPC/REST API-login path to an allowlist. Optional must-use mode.",
-        "homepage": "https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/dknauss/Require-Email-2FA/main/playground/demo-blueprint.json",
-        "stargazers_count": 3,
+        "id": 1319788156,
+        "name": "Keel",
+        "full_name": "newlocalmedia/Keel",
+        "html_url": "https://github.com/newlocalmedia/Keel",
+        "description": "Surface and set smart WordPress defaults with actionable Site Health reporting for security, privacy, performance, and core updates — including the same-line security patches your Updates screen may not show.",
+        "homepage": "https://newlocalmedia.github.io/projects/dknauss/Keel/",
+        "stargazers_count": 4,
         "language": "PHP",
-        "updated_at": "2026-12-29T12:23:07Z",
+        "updated_at": "2026-12-30T19:21:40Z",
         "fork": false,
         "archived": false,
         "owner": {
@@ -418,7 +418,7 @@
           "homepage": null,
           "stargazers_count": 0,
           "language": null,
-          "updated_at": "2026-12-07T19:31:48Z",
+          "updated_at": "2026-12-30T07:45:18Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -521,15 +521,15 @@
       "total_repos": 9,
       "total_stars": 48,
       "latest_repo": {
-        "id": 1165510944,
-        "name": "the-drafting-table",
-        "full_name": "dknauss/the-drafting-table",
-        "html_url": "https://github.com/dknauss/the-drafting-table",
-        "description": "A Frank Lloyd Wright-era architect's notebook FSE block theme for WordPress — aged parchment, dot-grid overlays, blueprint borders, and refined architectural typography.",
+        "id": 1478477962,
+        "name": "dknauss",
+        "full_name": "dknauss/dknauss",
+        "html_url": "https://github.com/dknauss/dknauss",
+        "description": "Profile README",
         "homepage": null,
         "stargazers_count": 0,
-        "language": "PHP",
-        "updated_at": "2026-12-28T18:54:53Z",
+        "language": null,
+        "updated_at": "2026-12-30T07:45:18Z",
         "fork": false,
         "archived": false,
         "owner": {
