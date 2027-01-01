@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T19:54:05.664Z",
+  "generated_at": "2027-01-01T07:00:38.608Z",
   "accounts": [
     {
       "user": "newlocalmedia",
@@ -472,7 +472,7 @@
           "homepage": "https://dan.knauss.ca",
           "stargazers_count": 0,
           "language": "PHP",
-          "updated_at": "2026-12-27T20:16:04Z",
+          "updated_at": "2027-01-01T04:43:36Z",
           "fork": false,
           "archived": false,
           "owner": {
@@ -521,15 +521,15 @@
       "total_repos": 9,
       "total_stars": 48,
       "latest_repo": {
-        "id": 1165510944,
-        "name": "the-drafting-table",
-        "full_name": "dknauss/the-drafting-table",
-        "html_url": "https://github.com/dknauss/the-drafting-table",
-        "description": "A Frank Lloyd Wright-era architect's notebook FSE block theme for WordPress — aged parchment, dot-grid overlays, blueprint borders, and refined architectural typography.",
-        "homepage": null,
+        "id": 1175597908,
+        "name": "author-identity",
+        "full_name": "dknauss/author-identity",
+        "html_url": "https://github.com/dknauss/author-identity",
+        "description": "Structured author identity that travels with the work — across feeds, search, the fediverse, and AI — from one source of truth in WordPress.",
+        "homepage": "https://dan.knauss.ca",
         "stargazers_count": 0,
         "language": "PHP",
-        "updated_at": "2026-12-31T12:17:42Z",
+        "updated_at": "2027-01-01T04:43:36Z",
         "fork": false,
         "archived": false,
         "owner": {
