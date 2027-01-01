@@ -2,13 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://newlocalmedia.github.io/</loc>
-    <lastmod>2026-12-31T19:54:05.664Z</lastmod>
+    <lastmod>2027-01-01T07:00:38.608Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://newlocalmedia.github.io/projects/</loc>
-    <lastmod>2026-12-31T18:23:19Z</lastmod>
+    <lastmod>2027-01-01T04:43:36Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -20,7 +20,7 @@
   </url>
   <url>
     <loc>https://newlocalmedia.github.io/projects/dknauss/</loc>
-    <lastmod>2026-12-31T12:17:42Z</lastmod>
+    <lastmod>2027-01-01T04:43:36Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -74,7 +74,7 @@
   </url>
   <url>
     <loc>https://newlocalmedia.github.io/projects/dknauss/author-identity/</loc>
-    <lastmod>2026-12-27T20:16:04Z</lastmod>
+    <lastmod>2027-01-01T04:43:36Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
